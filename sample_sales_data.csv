@@ -1,0 +1,1201 @@
+Order_ID,Date,Product,Category,Region,Quantity,Sales,Profit,Customer_ID
+ORD-10737,2024-01-02,Dual Monitor Stand,Technology,East,2,234.52,-25.92,CUST-1191
+ORD-10845,2024-01-02,Leather Wallet,Apparel,West,2,83.75,38.06,CUST-1139
+ORD-10389,2024-01-03,Sports Socks (3-Pack),Apparel,West,5,81.53,51.55,CUST-1009
+ORD-10782,2024-01-03,Cross-Cut Paper Shredder,Office Supplies,East,5,426.26,118.12,CUST-1185
+ORD-11134,2024-01-03,Premium Hoodie,Apparel,South,4,236.19,91.67,CUST-1141
+ORD-10276,2024-01-04,Leather Wallet,Apparel,South,1,36.53,8.42,CUST-1213
+ORD-10508,2024-01-04,4-Tier Bookshelf,Furniture,East,1,185.88,29.71,CUST-1030
+ORD-10768,2024-01-04,Heavy Duty Stapler,Office Supplies,East,1,23.78,11.03,CUST-1183
+ORD-10935,2024-01-04,Sticky Notes (6-Pack),Office Supplies,East,1,7.71,3.58,CUST-1181
+ORD-10375,2024-01-05,Dual Monitor Stand,Technology,South,4,444.87,132.91,CUST-1154
+ORD-10773,2024-01-05,Premium Hoodie,Apparel,West,3,198.49,73.78,CUST-1015
+ORD-10125,2024-01-06,Ergonomic Desk,Furniture,West,4,1411.46,271.62,CUST-1025
+ORD-10709,2024-01-06,Premium Binder,Office Supplies,West,3,46.02,23.27,CUST-1227
+ORD-10059,2024-01-07,Premium Hoodie,Apparel,East,1,65.85,-8.47,CUST-1074
+ORD-10075,2024-01-07,Designer Sunglasses,Apparel,West,1,159.1,77.01,CUST-1143
+ORD-10087,2024-01-07,Sports Socks (3-Pack),Apparel,West,4,63.38,37.1,CUST-1241
+ORD-10108,2024-01-08,Filing Cabinet,Furniture,South,1,106.18,13.09,CUST-1080
+ORD-10662,2024-01-10,Cross-Cut Paper Shredder,Office Supplies,South,3,242.77,64.86,CUST-1028
+ORD-11073,2024-01-10,Ergonomic Desk,Furniture,East,1,360.6,64.69,CUST-1018
+ORD-10090,2024-01-11,Filing Cabinet,Furniture,West,2,236.26,63.17,CUST-1129
+ORD-10101,2024-01-11,Laptop Pro,Technology,South,1,1159.51,272.68,CUST-1185
+ORD-10406,2024-01-11,Premium Binder,Office Supplies,West,1,16.1,7.4,CUST-1234
+ORD-10723,2024-01-11,Premium Hoodie,Apparel,Midwest,5,322.88,122.98,CUST-1234
+ORD-10797,2024-01-11,Ergonomic Desk,Furniture,South,3,1039.84,193.93,CUST-1232
+ORD-11059,2024-01-11,Leather Wallet,Apparel,Midwest,1,39.75,21.37,CUST-1016
+ORD-10876,2024-01-13,4-Tier Bookshelf,Furniture,West,1,195.25,31.48,CUST-1124
+ORD-10951,2024-01-13,Filing Cabinet,Furniture,East,1,111.32,27.19,CUST-1101
+ORD-10503,2024-01-14,SmartPhone X,Technology,East,2,1545.84,358.38,CUST-1126
+ORD-10226,2024-01-15,LED Desk Lamp,Furniture,East,1,44.8,16.6,CUST-1039
+ORD-10530,2024-01-15,Leather Wallet,Apparel,East,2,81.22,37.32,CUST-1197
+ORD-10685,2024-01-19,Noise-Cancelling Headphones,Technology,West,2,529.77,173.82,CUST-1150
+ORD-10440,2024-01-20,Cross-Cut Paper Shredder,Office Supplies,South,1,81.36,20.73,CUST-1029
+ORD-10457,2024-01-20,Wireless Mouse,Technology,East,1,49.35,20.39,CUST-1137
+ORD-10544,2024-01-20,SmartPhone X,Technology,East,3,2294.2,575.48,CUST-1148
+ORD-10806,2024-01-20,Gel Pens Pack,Office Supplies,Midwest,3,36.97,-5.5,CUST-1054
+ORD-11172,2024-01-21,Designer Sunglasses,Apparel,Midwest,2,311.49,143.08,CUST-1148
+ORD-11084,2024-01-23,Premium Hoodie,Apparel,Midwest,2,136.35,51.4,CUST-1168
+ORD-10794,2024-01-25,Laptop Pro,Technology,West,5,6042.57,1412.07,CUST-1048
+ORD-10042,2024-01-27,Wireless Mouse,Technology,West,1,52.11,1.98,CUST-1009
+ORD-10984,2024-01-27,Gel Pens Pack,Office Supplies,West,3,39.03,25.34,CUST-1239
+ORD-11057,2024-01-27,Sports Socks (3-Pack),Apparel,West,2,32.87,11.07,CUST-1206
+ORD-10230,2024-01-28,Designer Sunglasses,Apparel,Midwest,1,154.07,64.23,CUST-1148
+ORD-10463,2024-01-29,Sticky Notes (6-Pack),Office Supplies,East,1,8.18,5.58,CUST-1061
+ORD-11171,2024-01-29,Premium Hoodie,Apparel,Midwest,1,66.77,15.96,CUST-1049
+ORD-10400,2024-01-31,Laptop Pro,Technology,East,10,11527.67,1696.81,CUST-1087
+ORD-10811,2024-01-31,Heavy Duty Stapler,Office Supplies,South,1,22.61,9.88,CUST-1167
+ORD-11163,2024-02-01,Premium Binder,Office Supplies,South,2,29.85,15.94,CUST-1118
+ORD-10196,2024-02-02,LED Desk Lamp,Furniture,East,2,93.86,34.79,CUST-1007
+ORD-10098,2024-02-03,Sports Socks (3-Pack),Apparel,West,1,15.05,9.77,CUST-1188
+ORD-10862,2024-02-03,Premium Binder,Office Supplies,East,1,15.62,3.21,CUST-1213
+ORD-10103,2024-02-04,Laptop Pro,Technology,West,4,5109.65,797.03,CUST-1190
+ORD-10473,2024-02-05,Premium Hoodie,Apparel,West,1,67.1,3.07,CUST-1011
+ORD-10541,2024-02-05,Wireless Mouse,Technology,West,1,55.03,26.28,CUST-1139
+ORD-10665,2024-02-06,Gel Pens Pack,Office Supplies,West,2,25.25,16.04,CUST-1139
+ORD-10842,2024-02-06,Dual Monitor Stand,Technology,South,1,108.96,30.78,CUST-1138
+ORD-11095,2024-02-06,Gel Pens Pack,Office Supplies,Midwest,1,11.49,6.73,CUST-1059
+ORD-11137,2024-02-06,Designer Sunglasses,Apparel,West,2,322.29,156.39,CUST-1018
+ORD-10104,2024-02-07,Laptop Pro,Technology,East,1,1177.04,269.29,CUST-1057
+ORD-10309,2024-02-07,Mesh Office Chair,Furniture,West,1,220.33,48.39,CUST-1115
+ORD-10921,2024-02-07,Sticky Notes (6-Pack),Office Supplies,West,1,8.14,3.78,CUST-1033
+ORD-10648,2024-02-08,Mesh Office Chair,Furniture,West,1,236.24,49.46,CUST-1241
+ORD-11132,2024-02-08,Premium Binder,Office Supplies,East,1,15.28,7.45,CUST-1014
+ORD-10554,2024-02-09,Sports Socks (3-Pack),Apparel,East,1,15.42,10.11,CUST-1071
+ORD-10106,2024-02-10,Sticky Notes (6-Pack),Office Supplies,Midwest,1,7.64,5.42,CUST-1126
+ORD-10233,2024-02-10,4-Tier Bookshelf,Furniture,Midwest,1,175.1,24.58,CUST-1235
+ORD-10908,2024-02-10,Dual Monitor Stand,Technology,West,1,130.95,37.27,CUST-1189
+ORD-11127,2024-02-11,Mesh Office Chair,Furniture,Midwest,1,220.04,45.52,CUST-1040
+ORD-10168,2024-02-15,Wireless Mouse,Technology,West,1,51.97,24.97,CUST-1161
+ORD-10380,2024-02-15,Laptop Pro,Technology,East,1,1245.7,280.27,CUST-1228
+ORD-10791,2024-02-15,Leather Wallet,Apparel,South,5,197.03,92.26,CUST-1207
+ORD-10072,2024-02-16,Designer Sunglasses,Apparel,West,1,158.88,53.32,CUST-1054
+ORD-10367,2024-02-16,Laptop Pro,Technology,West,1,1270.55,273.95,CUST-1062
+ORD-10429,2024-02-16,Gel Pens Pack,Office Supplies,West,1,12.35,6.92,CUST-1132
+ORD-10522,2024-02-16,SmartPhone X,Technology,East,3,2387.81,279.78,CUST-1125
+ORD-11068,2024-02-18,Mesh Office Chair,Furniture,South,2,414.76,9.95,CUST-1187
+ORD-10335,2024-02-20,LED Desk Lamp,Furniture,South,1,43.74,17.31,CUST-1083
+ORD-10597,2024-02-20,Wireless Mouse,Technology,East,3,153.59,74.97,CUST-1171
+ORD-10745,2024-02-20,4-Tier Bookshelf,Furniture,West,1,193.36,28.6,CUST-1055
+ORD-10814,2024-02-20,Athletic Sneakers,Apparel,East,1,106.09,26.14,CUST-1031
+ORD-10548,2024-02-21,Dual Monitor Stand,Technology,South,1,115.37,36.76,CUST-1142
+ORD-11128,2024-02-21,Premium Hoodie,Apparel,East,1,61.91,24.42,CUST-1093
+ORD-10445,2024-02-22,Heavy Duty Stapler,Office Supplies,West,1,27.47,11.6,CUST-1021
+ORD-10387,2024-02-23,Sticky Notes (6-Pack),Office Supplies,East,2,15.28,10.39,CUST-1066
+ORD-10080,2024-02-24,SmartPhone X,Technology,West,2,1656.16,444.29,CUST-1218
+ORD-10086,2024-02-24,Leather Wallet,Apparel,West,2,85.81,40.29,CUST-1062
+ORD-10619,2024-02-24,Mesh Office Chair,Furniture,East,1,215.01,40.07,CUST-1201
+ORD-10972,2024-02-25,Leather Wallet,Apparel,East,1,39.25,18.56,CUST-1015
+ORD-10700,2024-02-26,4-Tier Bookshelf,Furniture,West,3,545.42,65.2,CUST-1084
+ORD-11013,2024-02-26,Ergonomic Desk,Furniture,South,1,337.3,56.4,CUST-1168
+ORD-11028,2024-02-26,Gel Pens Pack,Office Supplies,West,1,12.75,4.2,CUST-1168
+ORD-10788,2024-02-27,Premium Binder,Office Supplies,Midwest,1,15.58,7.96,CUST-1106
+ORD-11000,2024-02-28,SmartPhone X,Technology,West,3,2566.98,416.77,CUST-1228
+ORD-10414,2024-02-29,Gel Pens Pack,Office Supplies,West,1,13.09,8.01,CUST-1127
+ORD-10981,2024-03-02,4-Tier Bookshelf,Furniture,West,2,361.4,57.43,CUST-1059
+ORD-10353,2024-03-03,4-Tier Bookshelf,Furniture,Midwest,1,174.95,24.61,CUST-1226
+ORD-10570,2024-03-03,Leather Wallet,Apparel,East,2,80.28,28.42,CUST-1183
+ORD-10561,2024-03-05,Noise-Cancelling Headphones,Technology,South,1,242.16,76.43,CUST-1247
+ORD-11180,2024-03-05,SmartPhone X,Technology,West,1,857.48,235.48,CUST-1035
+ORD-10437,2024-03-06,Gel Pens Pack,Office Supplies,Midwest,1,12.02,7.18,CUST-1028
+ORD-10221,2024-03-07,LED Desk Lamp,Furniture,East,10,468.35,82.44,CUST-1112
+ORD-10449,2024-03-07,Premium Binder,Office Supplies,East,2,30.58,14.98,CUST-1093
+ORD-10725,2024-03-07,Filing Cabinet,Furniture,South,1,102.74,26.5,CUST-1090
+ORD-10300,2024-03-08,Wireless Mouse,Technology,West,1,54.55,26.7,CUST-1201
+ORD-10898,2024-03-08,Athletic Sneakers,Apparel,East,1,107.34,41.22,CUST-1075
+ORD-10702,2024-03-09,Mesh Office Chair,Furniture,West,1,240.94,48.92,CUST-1137
+ORD-11063,2024-03-09,Sports Socks (3-Pack),Apparel,Midwest,2,30.63,18.92,CUST-1012
+ORD-10152,2024-03-11,Leather Wallet,Apparel,East,2,78.36,41.02,CUST-1052
+ORD-11061,2024-03-13,Sticky Notes (6-Pack),Office Supplies,South,2,15.32,10.29,CUST-1137
+ORD-11178,2024-03-13,Premium Hoodie,Apparel,West,1,66.37,29.02,CUST-1097
+ORD-10114,2024-03-14,4-Tier Bookshelf,Furniture,Midwest,2,362.06,54.04,CUST-1059
+ORD-10123,2024-03-16,Premium Binder,Office Supplies,South,1,14.79,6.9,CUST-1212
+ORD-10924,2024-03-16,4-Tier Bookshelf,Furniture,East,1,176.31,28.86,CUST-1046
+ORD-10057,2024-03-17,Wireless Mouse,Technology,East,1,49.06,21.86,CUST-1169
+ORD-10607,2024-03-17,Premium Hoodie,Apparel,East,3,192.78,78.33,CUST-1093
+ORD-10475,2024-03-20,Premium Binder,Office Supplies,West,3,45.73,14.6,CUST-1001
+ORD-10248,2024-03-22,Sticky Notes (6-Pack),Office Supplies,East,1,7.8,5.21,CUST-1093
+ORD-11159,2024-03-22,Sticky Notes (6-Pack),Office Supplies,West,1,8.26,5.48,CUST-1109
+ORD-11175,2024-03-22,Premium Binder,Office Supplies,Midwest,2,28.54,14.63,CUST-1208
+ORD-10281,2024-03-23,Premium Hoodie,Apparel,West,1,70.6,30.61,CUST-1227
+ORD-10690,2024-03-23,Laptop Pro,Technology,West,1,1253.03,276.88,CUST-1195
+ORD-10397,2024-03-24,Designer Sunglasses,Apparel,West,1,161.07,70.31,CUST-1074
+ORD-10374,2024-03-25,SmartPhone X,Technology,West,3,2422.49,44.84,CUST-1235
+ORD-10586,2024-03-25,Cross-Cut Paper Shredder,Office Supplies,West,1,85.08,24.1,CUST-1000
+ORD-10577,2024-03-26,Wireless Mouse,Technology,West,3,151.26,1.68,CUST-1200
+ORD-10112,2024-03-27,Laptop Pro,Technology,South,2,2356.68,517.09,CUST-1165
+ORD-10551,2024-03-27,Dual Monitor Stand,Technology,Midwest,1,114.3,35.48,CUST-1030
+ORD-10918,2024-03-27,Filing Cabinet,Furniture,East,2,225.11,7.33,CUST-1083
+ORD-11089,2024-03-27,Gel Pens Pack,Office Supplies,Midwest,1,12.22,5.06,CUST-1106
+ORD-11177,2024-03-27,Gel Pens Pack,Office Supplies,East,4,45.66,19.44,CUST-1015
+ORD-10063,2024-03-28,Athletic Sneakers,Apparel,Midwest,3,327.27,114.17,CUST-1106
+ORD-10285,2024-03-28,Laptop Pro,Technology,South,1,1096.3,241.33,CUST-1029
+ORD-10912,2024-03-28,Leather Wallet,Apparel,South,1,36.85,18.59,CUST-1106
+ORD-10310,2024-03-29,Noise-Cancelling Headphones,Technology,West,1,257.37,68.33,CUST-1000
+ORD-10432,2024-03-29,Leather Wallet,Apparel,Midwest,5,194.82,-21.22,CUST-1131
+ORD-10478,2024-03-30,SmartPhone X,Technology,Midwest,1,764.31,207.82,CUST-1165
+ORD-10792,2024-03-30,Dual Monitor Stand,Technology,West,3,361.21,113.68,CUST-1202
+ORD-11011,2024-03-31,Mesh Office Chair,Furniture,East,1,225.17,44.57,CUST-1208
+ORD-11120,2024-03-31,Noise-Cancelling Headphones,Technology,South,2,466.24,159.43,CUST-1106
+ORD-10329,2024-04-01,Ergonomic Desk,Furniture,West,2,764.92,146.36,CUST-1161
+ORD-10434,2024-04-01,Cross-Cut Paper Shredder,Office Supplies,Midwest,1,81.07,21.14,CUST-1224
+ORD-10952,2024-04-01,Filing Cabinet,Furniture,South,1,107.19,13.58,CUST-1222
+ORD-11049,2024-04-01,Gel Pens Pack,Office Supplies,West,1,12.81,4.69,CUST-1169
+ORD-10818,2024-04-02,Laptop Pro,Technology,South,1,1092.67,264.02,CUST-1112
+ORD-10117,2024-04-03,4-Tier Bookshelf,Furniture,East,1,176.43,10.65,CUST-1168
+ORD-10237,2024-04-03,SmartPhone X,Technology,West,5,4291.04,1075.61,CUST-1238
+ORD-10583,2024-04-03,Designer Sunglasses,Apparel,West,2,307.38,140.65,CUST-1085
+ORD-10208,2024-04-04,Cross-Cut Paper Shredder,Office Supplies,East,1,83.77,23.33,CUST-1153
+ORD-10247,2024-04-04,Cross-Cut Paper Shredder,Office Supplies,South,2,165.08,43.62,CUST-1111
+ORD-10622,2024-04-04,Gel Pens Pack,Office Supplies,Midwest,3,34.6,20.89,CUST-1100
+ORD-10581,2024-04-06,Ergonomic Desk,Furniture,West,1,382.21,65.86,CUST-1001
+ORD-11036,2024-04-08,Cross-Cut Paper Shredder,Office Supplies,East,2,175.41,50.61,CUST-1107
+ORD-10293,2024-04-10,Heavy Duty Stapler,Office Supplies,East,1,23.82,10.05,CUST-1165
+ORD-10545,2024-04-10,LED Desk Lamp,Furniture,Midwest,3,136.16,53.25,CUST-1012
+ORD-10608,2024-04-11,SmartPhone X,Technology,South,5,3929.7,604.73,CUST-1020
+ORD-10624,2024-04-11,Athletic Sneakers,Apparel,West,1,120.77,17.59,CUST-1127
+ORD-10672,2024-04-11,Ergonomic Desk,Furniture,West,1,375.72,61.54,CUST-1038
+ORD-10628,2024-04-12,Leather Wallet,Apparel,East,1,38.47,-3.64,CUST-1066
+ORD-10755,2024-04-13,Cross-Cut Paper Shredder,Office Supplies,West,1,85.31,25.12,CUST-1154
+ORD-11024,2024-04-13,LED Desk Lamp,Furniture,Midwest,1,46.25,18.9,CUST-1205
+ORD-10394,2024-04-14,Gel Pens Pack,Office Supplies,Midwest,2,23.36,14.46,CUST-1220
+ORD-10960,2024-04-14,Premium Binder,Office Supplies,West,2,30.81,13.96,CUST-1187
+ORD-10964,2024-04-14,SmartPhone X,Technology,South,1,743.22,191.84,CUST-1118
+ORD-11184,2024-04-14,Sticky Notes (6-Pack),Office Supplies,West,1,8.48,5.38,CUST-1173
+ORD-10999,2024-04-16,Laptop Pro,Technology,West,3,3935.02,914.76,CUST-1203
+ORD-10187,2024-04-17,Noise-Cancelling Headphones,Technology,East,1,250.71,92.75,CUST-1186
+ORD-10832,2024-04-17,4-Tier Bookshelf,Furniture,West,2,377.68,-5.71,CUST-1175
+ORD-11153,2024-04-17,Noise-Cancelling Headphones,Technology,South,1,234.96,78.95,CUST-1241
+ORD-10691,2024-04-19,Filing Cabinet,Furniture,South,8,849.14,192.85,CUST-1181
+ORD-10133,2024-04-20,LED Desk Lamp,Furniture,West,1,47.76,18.99,CUST-1115
+ORD-10774,2024-04-20,Leather Wallet,Apparel,West,1,42.95,19.7,CUST-1182
+ORD-11058,2024-04-20,Wireless Mouse,Technology,West,2,103.61,-9.03,CUST-1066
+ORD-11197,2024-04-20,Sports Socks (3-Pack),Apparel,West,1,15.94,8.81,CUST-1087
+ORD-10088,2024-04-22,Wireless Mouse,Technology,East,1,50.05,23.16,CUST-1227
+ORD-10154,2024-04-22,Designer Sunglasses,Apparel,West,3,472.03,213.55,CUST-1082
+ORD-10815,2024-04-22,Premium Hoodie,Apparel,Midwest,2,130.58,47.61,CUST-1099
+ORD-10771,2024-04-23,4-Tier Bookshelf,Furniture,Midwest,3,523.91,81.03,CUST-1203
+ORD-10468,2024-04-24,Noise-Cancelling Headphones,Technology,South,3,694.3,239.86,CUST-1186
+ORD-10976,2024-04-24,Laptop Pro,Technology,West,1,1263.05,285.07,CUST-1181
+ORD-11158,2024-04-24,Noise-Cancelling Headphones,Technology,East,2,502.58,174.75,CUST-1067
+ORD-10326,2024-04-25,Cross-Cut Paper Shredder,Office Supplies,East,1,85.07,24.63,CUST-1134
+ORD-10855,2024-04-25,Wireless Mouse,Technology,West,1,50.04,21.21,CUST-1106
+ORD-10477,2024-04-28,Cross-Cut Paper Shredder,Office Supplies,West,2,172.67,49.92,CUST-1087
+ORD-11135,2024-04-28,Athletic Sneakers,Apparel,West,1,113.28,39.5,CUST-1045
+ORD-10887,2024-04-29,Sports Socks (3-Pack),Apparel,East,5,78.73,3.46,CUST-1247
+ORD-10459,2024-04-30,LED Desk Lamp,Furniture,Midwest,2,87.77,35.85,CUST-1233
+ORD-10809,2024-04-30,Sports Socks (3-Pack),Apparel,West,2,30.64,18.58,CUST-1080
+ORD-10893,2024-04-30,Dual Monitor Stand,Technology,South,1,116.7,32.2,CUST-1224
+ORD-10261,2024-05-01,Sticky Notes (6-Pack),Office Supplies,West,2,16.87,11.05,CUST-1125
+ORD-10819,2024-05-01,Mesh Office Chair,Furniture,West,5,1146.46,127.77,CUST-1172
+ORD-10949,2024-05-01,Premium Binder,Office Supplies,West,2,31.39,14.29,CUST-1053
+ORD-10659,2024-05-02,Gel Pens Pack,Office Supplies,South,2,23.61,14.81,CUST-1149
+ORD-10006,2024-05-04,Premium Binder,Office Supplies,East,2,29.14,14.81,CUST-1151
+ORD-10411,2024-05-04,Premium Hoodie,Apparel,East,4,247.69,95.9,CUST-1231
+ORD-10589,2024-05-04,Premium Binder,Office Supplies,South,1,14.69,7.67,CUST-1150
+ORD-10810,2024-05-04,4-Tier Bookshelf,Furniture,East,1,186.55,26.77,CUST-1093
+ORD-10823,2024-05-05,Premium Hoodie,Apparel,Midwest,1,63.72,0.0,CUST-1015
+ORD-11141,2024-05-06,Athletic Sneakers,Apparel,East,1,115.14,17.47,CUST-1058
+ORD-10384,2024-05-08,Mesh Office Chair,Furniture,West,1,225.04,47.51,CUST-1232
+ORD-10763,2024-05-08,Premium Hoodie,Apparel,East,3,193.18,44.64,CUST-1096
+ORD-11014,2024-05-08,Gel Pens Pack,Office Supplies,West,2,25.34,16.26,CUST-1141
+ORD-10494,2024-05-09,Cross-Cut Paper Shredder,Office Supplies,Midwest,1,82.32,23.6,CUST-1181
+ORD-10653,2024-05-09,Mesh Office Chair,Furniture,East,2,443.77,82.4,CUST-1212
+ORD-10428,2024-05-13,Sticky Notes (6-Pack),Office Supplies,East,1,8.07,4.87,CUST-1012
+ORD-11038,2024-05-14,SmartPhone X,Technology,South,1,749.51,204.03,CUST-1062
+ORD-10409,2024-05-15,Filing Cabinet,Furniture,East,1,108.83,26.71,CUST-1085
+ORD-10635,2024-05-16,LED Desk Lamp,Furniture,Midwest,1,43.92,16.64,CUST-1203
+ORD-11055,2024-05-16,SmartPhone X,Technology,East,3,2468.73,671.27,CUST-1003
+ORD-11100,2024-05-16,Cross-Cut Paper Shredder,Office Supplies,Midwest,1,88.3,26.46,CUST-1017
+ORD-10447,2024-05-17,Dual Monitor Stand,Technology,Midwest,4,498.79,145.63,CUST-1004
+ORD-10933,2024-05-17,Dual Monitor Stand,Technology,East,2,246.32,74.19,CUST-1215
+ORD-10866,2024-05-19,4-Tier Bookshelf,Furniture,Midwest,3,550.06,86.64,CUST-1202
+ORD-10279,2024-05-20,Gel Pens Pack,Office Supplies,West,10,121.1,68.82,CUST-1235
+ORD-10446,2024-05-20,Designer Sunglasses,Apparel,West,1,155.75,63.54,CUST-1007
+ORD-10539,2024-05-20,Premium Binder,Office Supplies,East,4,60.81,30.58,CUST-1098
+ORD-11039,2024-05-20,Laptop Pro,Technology,West,5,6107.09,1429.7,CUST-1053
+ORD-10358,2024-05-21,Mesh Office Chair,Furniture,East,1,223.5,45.31,CUST-1113
+ORD-11117,2024-05-21,Wireless Mouse,Technology,East,1,52.27,25.67,CUST-1137
+ORD-10126,2024-05-22,Heavy Duty Stapler,Office Supplies,West,3,82.57,34.85,CUST-1223
+ORD-10902,2024-05-22,Leather Wallet,Apparel,West,1,41.25,15.76,CUST-1192
+ORD-11151,2024-05-22,4-Tier Bookshelf,Furniture,West,1,183.44,13.15,CUST-1241
+ORD-10135,2024-05-24,Cross-Cut Paper Shredder,Office Supplies,West,1,86.68,25.82,CUST-1111
+ORD-10666,2024-05-24,Ergonomic Desk,Furniture,Midwest,2,731.35,91.55,CUST-1168
+ORD-10465,2024-05-25,Cross-Cut Paper Shredder,Office Supplies,West,1,92.18,24.54,CUST-1011
+ORD-10034,2024-05-28,Noise-Cancelling Headphones,Technology,West,4,1021.64,387.57,CUST-1201
+ORD-10919,2024-05-28,Sticky Notes (6-Pack),Office Supplies,East,1,7.9,5.06,CUST-1246
+ORD-10421,2024-05-29,Ergonomic Desk,Furniture,West,1,384.33,72.08,CUST-1230
+ORD-10669,2024-05-31,Gel Pens Pack,Office Supplies,West,5,65.21,41.54,CUST-1115
+ORD-10676,2024-05-31,SmartPhone X,Technology,East,4,3354.87,798.83,CUST-1101
+ORD-10346,2024-06-02,Sticky Notes (6-Pack),Office Supplies,West,3,25.63,15.99,CUST-1181
+ORD-10011,2024-06-03,Ergonomic Desk,Furniture,West,3,1151.42,218.59,CUST-1196
+ORD-10458,2024-06-04,LED Desk Lamp,Furniture,West,1,47.69,19.12,CUST-1000
+ORD-10172,2024-06-06,Sticky Notes (6-Pack),Office Supplies,West,1,8.2,5.15,CUST-1179
+ORD-10169,2024-06-07,Athletic Sneakers,Apparel,West,5,604.4,-16.9,CUST-1240
+ORD-10929,2024-06-10,Premium Hoodie,Apparel,South,1,60.28,9.87,CUST-1154
+ORD-10050,2024-06-11,Ergonomic Desk,Furniture,Midwest,1,336.92,63.27,CUST-1061
+ORD-10302,2024-06-13,Filing Cabinet,Furniture,East,1,111.99,-1.88,CUST-1144
+ORD-10549,2024-06-13,Designer Sunglasses,Apparel,West,5,815.8,-92.52,CUST-1012
+ORD-11003,2024-06-13,Sticky Notes (6-Pack),Office Supplies,East,10,82.91,51.1,CUST-1187
+ORD-10297,2024-06-14,Wireless Mouse,Technology,West,1,51.69,23.0,CUST-1212
+ORD-11001,2024-06-14,Leather Wallet,Apparel,West,3,121.52,57.48,CUST-1201
+ORD-10017,2024-06-15,Designer Sunglasses,Apparel,West,2,327.44,161.32,CUST-1061
+ORD-10568,2024-06-15,Cross-Cut Paper Shredder,Office Supplies,East,2,178.34,47.27,CUST-1071
+ORD-10170,2024-06-18,Mesh Office Chair,Furniture,South,1,199.63,40.97,CUST-1206
+ORD-10847,2024-06-18,4-Tier Bookshelf,Furniture,West,3,551.11,78.77,CUST-1104
+ORD-11139,2024-06-18,Ergonomic Desk,Furniture,West,1,368.26,61.16,CUST-1139
+ORD-11152,2024-06-18,Designer Sunglasses,Apparel,Midwest,5,727.81,322.91,CUST-1006
+ORD-10609,2024-06-19,Gel Pens Pack,Office Supplies,West,5,60.44,39.74,CUST-1040
+ORD-10844,2024-06-21,Sports Socks (3-Pack),Apparel,Midwest,2,28.52,10.99,CUST-1061
+ORD-10360,2024-06-22,Athletic Sneakers,Apparel,Midwest,3,313.72,118.54,CUST-1096
+ORD-10753,2024-06-22,Sports Socks (3-Pack),Apparel,Midwest,1,15.75,5.83,CUST-1134
+ORD-10225,2024-06-24,Dual Monitor Stand,Technology,West,2,253.82,-29.93,CUST-1081
+ORD-10418,2024-06-24,Sports Socks (3-Pack),Apparel,West,2,31.45,18.87,CUST-1147
+ORD-10396,2024-06-28,Designer Sunglasses,Apparel,East,2,294.97,132.7,CUST-1232
+ORD-10349,2024-07-02,Filing Cabinet,Furniture,South,1,109.21,26.65,CUST-1206
+ORD-11077,2024-07-02,Mesh Office Chair,Furniture,West,1,236.22,44.88,CUST-1219
+ORD-10110,2024-07-03,Premium Hoodie,Apparel,South,2,126.46,52.89,CUST-1115
+ORD-10865,2024-07-03,Sports Socks (3-Pack),Apparel,East,4,60.62,38.12,CUST-1200
+ORD-10957,2024-07-03,Heavy Duty Stapler,Office Supplies,West,1,25.37,12.31,CUST-1244
+ORD-10987,2024-07-03,Cross-Cut Paper Shredder,Office Supplies,West,1,86.94,26.55,CUST-1024
+ORD-11101,2024-07-05,Athletic Sneakers,Apparel,West,2,233.46,75.53,CUST-1201
+ORD-10189,2024-07-06,Premium Hoodie,Apparel,Midwest,1,67.54,26.42,CUST-1015
+ORD-10250,2024-07-06,Designer Sunglasses,Apparel,West,2,307.72,132.31,CUST-1208
+ORD-10801,2024-07-06,Noise-Cancelling Headphones,Technology,East,1,254.07,80.54,CUST-1048
+ORD-11088,2024-07-08,Sticky Notes (6-Pack),Office Supplies,South,3,22.48,8.55,CUST-1191
+ORD-10241,2024-07-09,Cross-Cut Paper Shredder,Office Supplies,Midwest,3,261.8,68.97,CUST-1206
+ORD-10994,2024-07-09,Noise-Cancelling Headphones,Technology,West,1,273.51,93.72,CUST-1170
+ORD-11027,2024-07-09,Wireless Mouse,Technology,West,1,53.57,22.6,CUST-1150
+ORD-10263,2024-07-10,Filing Cabinet,Furniture,East,1,111.78,25.5,CUST-1009
+ORD-10603,2024-07-10,Gel Pens Pack,Office Supplies,East,2,23.44,8.23,CUST-1089
+ORD-10527,2024-07-11,4-Tier Bookshelf,Furniture,West,1,185.17,27.6,CUST-1137
+ORD-10985,2024-07-11,Cross-Cut Paper Shredder,Office Supplies,Midwest,1,83.14,2.23,CUST-1180
+ORD-10864,2024-07-13,Mesh Office Chair,Furniture,West,2,473.55,96.67,CUST-1016
+ORD-10047,2024-07-14,LED Desk Lamp,Furniture,West,2,95.09,38.78,CUST-1208
+ORD-10077,2024-07-14,Leather Wallet,Apparel,West,8,320.53,155.39,CUST-1210
+ORD-10269,2024-07-14,Mesh Office Chair,Furniture,East,1,218.25,43.67,CUST-1056
+ORD-10382,2024-07-14,Dual Monitor Stand,Technology,East,4,481.6,60.06,CUST-1238
+ORD-10610,2024-07-16,Cross-Cut Paper Shredder,Office Supplies,East,2,162.95,43.25,CUST-1171
+ORD-10181,2024-07-18,Noise-Cancelling Headphones,Technology,West,2,504.77,167.78,CUST-1181
+ORD-10694,2024-07-18,Sports Socks (3-Pack),Apparel,South,2,27.14,14.86,CUST-1129
+ORD-10185,2024-07-19,Noise-Cancelling Headphones,Technology,East,2,493.9,172.19,CUST-1101
+ORD-10512,2024-07-19,Filing Cabinet,Furniture,East,2,221.18,51.14,CUST-1152
+ORD-10916,2024-07-19,LED Desk Lamp,Furniture,Midwest,1,45.56,18.46,CUST-1210
+ORD-10558,2024-07-20,Laptop Pro,Technology,Midwest,1,1174.45,274.84,CUST-1112
+ORD-11051,2024-07-21,Athletic Sneakers,Apparel,South,1,105.87,18.58,CUST-1231
+ORD-10157,2024-07-22,Leather Wallet,Apparel,West,5,204.69,96.53,CUST-1081
+ORD-11174,2024-07-22,Heavy Duty Stapler,Office Supplies,East,1,25.45,12.3,CUST-1086
+ORD-10718,2024-07-23,LED Desk Lamp,Furniture,West,1,45.87,17.52,CUST-1151
+ORD-10738,2024-07-23,Noise-Cancelling Headphones,Technology,East,3,743.0,110.08,CUST-1229
+ORD-10645,2024-07-24,Wireless Mouse,Technology,Midwest,2,104.31,51.1,CUST-1040
+ORD-10171,2024-07-25,Sticky Notes (6-Pack),Office Supplies,West,1,8.21,2.18,CUST-1128
+ORD-10667,2024-07-25,Sports Socks (3-Pack),Apparel,West,5,82.33,49.24,CUST-1179
+ORD-11085,2024-07-26,Sticky Notes (6-Pack),Office Supplies,Midwest,3,24.41,17.42,CUST-1061
+ORD-10260,2024-07-27,Designer Sunglasses,Apparel,South,1,146.78,41.01,CUST-1212
+ORD-10642,2024-07-27,Athletic Sneakers,Apparel,West,3,361.63,127.41,CUST-1026
+ORD-10703,2024-07-27,LED Desk Lamp,Furniture,Midwest,10,450.31,169.61,CUST-1071
+ORD-10322,2024-07-28,Cross-Cut Paper Shredder,Office Supplies,Midwest,3,265.24,72.06,CUST-1228
+ORD-10388,2024-07-28,SmartPhone X,Technology,Midwest,2,1567.71,398.72,CUST-1181
+ORD-10565,2024-07-28,4-Tier Bookshelf,Furniture,South,3,529.01,87.03,CUST-1237
+ORD-10656,2024-07-31,Ergonomic Desk,Furniture,East,1,334.76,57.94,CUST-1097
+ORD-10860,2024-07-31,Heavy Duty Stapler,Office Supplies,East,4,103.66,43.35,CUST-1068
+ORD-10383,2024-08-01,LED Desk Lamp,Furniture,West,1,49.09,1.06,CUST-1234
+ORD-10707,2024-08-01,Ergonomic Desk,Furniture,West,8,2945.51,564.27,CUST-1067
+ORD-11110,2024-08-01,4-Tier Bookshelf,Furniture,West,5,962.16,143.51,CUST-1100
+ORD-10990,2024-08-02,Ergonomic Desk,Furniture,East,1,358.57,68.18,CUST-1107
+ORD-10580,2024-08-03,LED Desk Lamp,Furniture,West,2,90.65,39.66,CUST-1061
+ORD-10843,2024-08-05,Ergonomic Desk,Furniture,South,2,688.94,84.6,CUST-1123
+ORD-11189,2024-08-05,Athletic Sneakers,Apparel,West,5,603.5,96.91,CUST-1112
+ORD-11054,2024-08-07,Wireless Mouse,Technology,West,3,160.49,-13.43,CUST-1017
+ORD-11098,2024-08-07,Sticky Notes (6-Pack),Office Supplies,South,3,21.91,7.28,CUST-1099
+ORD-10420,2024-08-10,Leather Wallet,Apparel,West,1,43.67,22.84,CUST-1213
+ORD-10730,2024-08-10,Premium Binder,Office Supplies,West,2,30.93,16.03,CUST-1104
+ORD-11154,2024-08-10,4-Tier Bookshelf,Furniture,West,3,576.59,82.3,CUST-1124
+ORD-10351,2024-08-11,Designer Sunglasses,Apparel,Midwest,1,154.32,63.23,CUST-1223
+ORD-10362,2024-08-11,Premium Binder,Office Supplies,West,2,30.83,-0.4,CUST-1034
+ORD-10955,2024-08-11,Dual Monitor Stand,Technology,Midwest,2,243.9,46.38,CUST-1128
+ORD-10923,2024-08-13,Gel Pens Pack,Office Supplies,West,3,36.64,21.22,CUST-1124
+ORD-10641,2024-08-14,LED Desk Lamp,Furniture,East,1,43.97,16.91,CUST-1180
+ORD-10850,2024-08-14,Premium Hoodie,Apparel,South,2,122.14,51.67,CUST-1168
+ORD-10084,2024-08-15,Gel Pens Pack,Office Supplies,Midwest,4,48.93,27.15,CUST-1133
+ORD-10097,2024-08-15,Laptop Pro,Technology,West,1,1233.38,274.93,CUST-1243
+ORD-10537,2024-08-15,Premium Binder,Office Supplies,West,1,16.53,8.96,CUST-1084
+ORD-10748,2024-08-16,Heavy Duty Stapler,Office Supplies,East,1,25.44,11.43,CUST-1201
+ORD-10805,2024-08-16,LED Desk Lamp,Furniture,West,3,136.22,53.8,CUST-1231
+ORD-10113,2024-08-17,Premium Binder,Office Supplies,West,3,48.27,24.28,CUST-1233
+ORD-10540,2024-08-17,Athletic Sneakers,Apparel,Midwest,2,227.02,80.44,CUST-1142
+ORD-11002,2024-08-17,Dual Monitor Stand,Technology,West,1,130.99,41.69,CUST-1107
+ORD-11118,2024-08-17,Gel Pens Pack,Office Supplies,East,3,34.46,21.75,CUST-1215
+ORD-11194,2024-08-17,Sticky Notes (6-Pack),Office Supplies,South,1,7.39,4.6,CUST-1022
+ORD-10145,2024-08-18,Premium Hoodie,Apparel,East,1,61.75,-0.76,CUST-1176
+ORD-10501,2024-08-18,Premium Binder,Office Supplies,West,1,15.21,7.84,CUST-1111
+ORD-11022,2024-08-18,Gel Pens Pack,Office Supplies,East,2,23.54,6.72,CUST-1043
+ORD-10895,2024-08-19,Leather Wallet,Apparel,Midwest,2,77.02,36.75,CUST-1101
+ORD-10828,2024-08-23,Sticky Notes (6-Pack),Office Supplies,West,1,8.67,5.36,CUST-1022
+ORD-11121,2024-08-23,Mesh Office Chair,Furniture,Midwest,1,215.82,-20.16,CUST-1246
+ORD-10897,2024-08-24,4-Tier Bookshelf,Furniture,Midwest,3,551.19,88.37,CUST-1030
+ORD-11019,2024-08-24,Sports Socks (3-Pack),Apparel,East,2,30.46,19.5,CUST-1013
+ORD-11043,2024-08-24,Heavy Duty Stapler,Office Supplies,West,2,50.79,20.65,CUST-1004
+ORD-10041,2024-08-26,Sports Socks (3-Pack),Apparel,Midwest,2,30.08,16.92,CUST-1028
+ORD-10657,2024-08-26,Sports Socks (3-Pack),Apparel,South,2,27.36,7.14,CUST-1115
+ORD-10606,2024-08-28,Wireless Mouse,Technology,Midwest,1,51.83,21.65,CUST-1003
+ORD-11026,2024-08-28,Dual Monitor Stand,Technology,West,1,122.3,38.18,CUST-1243
+ORD-10234,2024-08-29,Premium Hoodie,Apparel,West,1,68.59,27.58,CUST-1229
+ORD-10563,2024-08-29,Sticky Notes (6-Pack),Office Supplies,South,1,7.55,5.15,CUST-1233
+ORD-11106,2024-08-29,Mesh Office Chair,Furniture,East,2,453.67,96.74,CUST-1172
+ORD-10124,2024-08-30,Athletic Sneakers,Apparel,South,3,306.46,117.75,CUST-1001
+ORD-10986,2024-09-01,LED Desk Lamp,Furniture,South,1,41.48,-5.12,CUST-1026
+ORD-10839,2024-09-05,Wireless Mouse,Technology,West,1,51.65,22.57,CUST-1030
+ORD-10070,2024-09-06,Wireless Mouse,Technology,South,2,96.09,42.28,CUST-1032
+ORD-10299,2024-09-06,Cross-Cut Paper Shredder,Office Supplies,Midwest,2,172.83,51.72,CUST-1101
+ORD-10127,2024-09-10,Dual Monitor Stand,Technology,Midwest,1,119.01,37.7,CUST-1011
+ORD-10567,2024-09-11,4-Tier Bookshelf,Furniture,West,2,378.39,62.02,CUST-1011
+ORD-10973,2024-09-11,Athletic Sneakers,Apparel,East,2,220.91,70.94,CUST-1181
+ORD-11155,2024-09-12,Sports Socks (3-Pack),Apparel,West,1,15.58,6.7,CUST-1112
+ORD-10095,2024-09-13,Wireless Mouse,Technology,East,2,101.35,49.6,CUST-1195
+ORD-10663,2024-09-13,Leather Wallet,Apparel,Midwest,1,39.54,18.92,CUST-1148
+ORD-10030,2024-09-15,Wireless Mouse,Technology,East,1,49.11,23.47,CUST-1151
+ORD-10243,2024-09-15,Gel Pens Pack,Office Supplies,West,4,49.18,29.53,CUST-1219
+ORD-11123,2024-09-17,Mesh Office Chair,Furniture,West,1,236.53,51.9,CUST-1182
+ORD-11200,2024-09-17,Ergonomic Desk,Furniture,West,5,1921.55,344.23,CUST-1120
+ORD-10311,2024-09-18,LED Desk Lamp,Furniture,West,3,147.22,57.59,CUST-1114
+ORD-10214,2024-09-21,Sticky Notes (6-Pack),Office Supplies,East,1,7.73,5.12,CUST-1207
+ORD-10068,2024-09-22,Sticky Notes (6-Pack),Office Supplies,East,2,15.88,10.83,CUST-1039
+ORD-11108,2024-09-23,Gel Pens Pack,Office Supplies,West,1,12.69,7.95,CUST-1241
+ORD-10841,2024-09-24,Filing Cabinet,Furniture,West,1,110.26,-10.06,CUST-1164
+ORD-11020,2024-09-25,SmartPhone X,Technology,Midwest,4,3140.42,766.92,CUST-1059
+ORD-10180,2024-09-27,Premium Binder,Office Supplies,East,4,58.83,30.32,CUST-1022
+ORD-10427,2024-09-27,4-Tier Bookshelf,Furniture,East,4,698.88,62.21,CUST-1046
+ORD-10026,2024-09-28,Laptop Pro,Technology,South,2,2189.19,240.09,CUST-1132
+ORD-10211,2024-09-29,Laptop Pro,Technology,West,1,1314.23,295.41,CUST-1105
+ORD-10228,2024-09-29,Wireless Mouse,Technology,West,1,50.95,0.42,CUST-1165
+ORD-10746,2024-09-29,Ergonomic Desk,Furniture,Midwest,1,346.5,67.02,CUST-1195
+ORD-10975,2024-09-29,Filing Cabinet,Furniture,East,1,114.24,29.8,CUST-1141
+ORD-10954,2024-10-02,Heavy Duty Stapler,Office Supplies,Midwest,3,77.61,34.12,CUST-1182
+ORD-11042,2024-10-02,LED Desk Lamp,Furniture,West,5,242.47,101.63,CUST-1155
+ORD-10350,2024-10-03,Gel Pens Pack,Office Supplies,West,1,12.1,5.13,CUST-1084
+ORD-10816,2024-10-03,Dual Monitor Stand,Technology,West,8,1001.64,317.96,CUST-1180
+ORD-10018,2024-10-04,Laptop Pro,Technology,Midwest,2,2449.11,426.87,CUST-1163
+ORD-11082,2024-10-04,Sports Socks (3-Pack),Apparel,East,2,29.17,9.63,CUST-1141
+ORD-10031,2024-10-05,Leather Wallet,Apparel,West,1,43.14,21.72,CUST-1014
+ORD-10559,2024-10-05,Noise-Cancelling Headphones,Technology,East,4,955.17,327.75,CUST-1097
+ORD-10643,2024-10-05,Athletic Sneakers,Apparel,South,1,109.53,36.92,CUST-1015
+ORD-10644,2024-10-05,Wireless Mouse,Technology,West,1,53.39,-2.66,CUST-1021
+ORD-10695,2024-10-05,Athletic Sneakers,Apparel,East,4,461.97,161.0,CUST-1216
+ORD-10759,2024-10-05,Sticky Notes (6-Pack),Office Supplies,West,2,16.71,4.63,CUST-1044
+ORD-10836,2024-10-05,Athletic Sneakers,Apparel,East,2,223.89,77.92,CUST-1185
+ORD-10131,2024-10-07,Filing Cabinet,Furniture,West,2,236.17,53.58,CUST-1017
+ORD-10193,2024-10-08,Wireless Mouse,Technology,Midwest,1,50.62,21.09,CUST-1150
+ORD-10061,2024-10-11,Athletic Sneakers,Apparel,South,1,106.74,29.64,CUST-1009
+ORD-10282,2024-10-12,Filing Cabinet,Furniture,West,1,111.1,28.68,CUST-1132
+ORD-10417,2024-10-13,Premium Binder,Office Supplies,South,2,29.69,13.53,CUST-1020
+ORD-10435,2024-10-13,Sticky Notes (6-Pack),Office Supplies,West,3,24.08,16.81,CUST-1117
+ORD-10896,2024-10-13,4-Tier Bookshelf,Furniture,Midwest,1,183.94,18.15,CUST-1028
+ORD-11048,2024-10-13,Mesh Office Chair,Furniture,West,3,714.62,138.03,CUST-1241
+ORD-10727,2024-10-14,Leather Wallet,Apparel,West,1,40.1,19.66,CUST-1233
+ORD-10878,2024-10-14,Sticky Notes (6-Pack),Office Supplies,West,4,32.39,0.5,CUST-1063
+ORD-10940,2024-10-14,Laptop Pro,Technology,South,2,2314.99,314.05,CUST-1137
+ORD-11156,2024-10-14,Noise-Cancelling Headphones,Technology,West,2,539.35,-40.11,CUST-1232
+ORD-10617,2024-10-15,Sticky Notes (6-Pack),Office Supplies,West,2,16.45,10.34,CUST-1191
+ORD-10155,2024-10-16,Filing Cabinet,Furniture,West,1,119.11,32.32,CUST-1082
+ORD-10444,2024-10-16,Mesh Office Chair,Furniture,Midwest,2,455.05,89.3,CUST-1196
+ORD-10765,2024-10-16,LED Desk Lamp,Furniture,East,2,92.24,39.33,CUST-1213
+ORD-11041,2024-10-16,SmartPhone X,Technology,South,3,2240.76,346.18,CUST-1179
+ORD-11065,2024-10-16,Gel Pens Pack,Office Supplies,West,1,12.52,7.0,CUST-1015
+ORD-10807,2024-10-17,LED Desk Lamp,Furniture,East,1,45.83,20.04,CUST-1086
+ORD-10874,2024-10-17,Athletic Sneakers,Apparel,East,10,1050.8,-52.28,CUST-1001
+ORD-11074,2024-10-17,Ergonomic Desk,Furniture,South,8,2764.45,466.38,CUST-1222
+ORD-10308,2024-10-18,SmartPhone X,Technology,East,1,838.95,221.89,CUST-1139
+ORD-10339,2024-10-18,Ergonomic Desk,Furniture,West,2,723.61,129.76,CUST-1132
+ORD-10425,2024-10-18,Mesh Office Chair,Furniture,East,5,1146.57,242.19,CUST-1084
+ORD-10120,2024-10-20,Dual Monitor Stand,Technology,East,3,358.67,99.74,CUST-1028
+ORD-10812,2024-10-20,Noise-Cancelling Headphones,Technology,East,2,519.46,164.04,CUST-1213
+ORD-10207,2024-10-22,Premium Binder,Office Supplies,Midwest,2,29.17,14.79,CUST-1148
+ORD-10721,2024-10-22,Designer Sunglasses,Apparel,East,1,143.84,59.92,CUST-1115
+ORD-10749,2024-10-23,Gel Pens Pack,Office Supplies,West,2,25.44,15.34,CUST-1172
+ORD-10853,2024-10-23,Sports Socks (3-Pack),Apparel,West,5,76.99,-11.19,CUST-1029
+ORD-10315,2024-10-24,Premium Hoodie,Apparel,Midwest,1,63.16,24.77,CUST-1107
+ORD-11181,2024-10-24,Sticky Notes (6-Pack),Office Supplies,East,1,8.37,4.98,CUST-1084
+ORD-10035,2024-10-26,Designer Sunglasses,Apparel,Midwest,1,154.51,73.13,CUST-1007
+ORD-10051,2024-10-26,Laptop Pro,Technology,South,2,2255.93,238.92,CUST-1101
+ORD-10054,2024-10-27,LED Desk Lamp,Furniture,Midwest,3,136.69,50.61,CUST-1077
+ORD-10083,2024-10-29,4-Tier Bookshelf,Furniture,East,4,710.49,55.79,CUST-1045
+ORD-10369,2024-10-29,Dual Monitor Stand,Technology,West,3,391.59,116.73,CUST-1215
+ORD-10623,2024-10-29,Dual Monitor Stand,Technology,South,1,118.37,28.34,CUST-1221
+ORD-10927,2024-10-29,Wireless Mouse,Technology,West,3,159.06,73.56,CUST-1219
+ORD-11193,2024-10-29,Cross-Cut Paper Shredder,Office Supplies,West,5,450.27,126.1,CUST-1143
+ORD-10270,2024-10-30,Sports Socks (3-Pack),Apparel,South,1,14.87,9.32,CUST-1096
+ORD-10040,2024-10-31,Noise-Cancelling Headphones,Technology,Midwest,3,752.62,288.47,CUST-1013
+ORD-10365,2024-10-31,Heavy Duty Stapler,Office Supplies,West,2,54.24,26.15,CUST-1231
+ORD-10859,2024-10-31,Heavy Duty Stapler,Office Supplies,East,3,75.54,35.59,CUST-1246
+ORD-10407,2024-11-01,Designer Sunglasses,Apparel,West,1,165.16,71.76,CUST-1043
+ORD-11190,2024-11-01,Leather Wallet,Apparel,West,1,42.15,21.71,CUST-1056
+ORD-10584,2024-11-02,4-Tier Bookshelf,Furniture,South,1,164.4,22.48,CUST-1036
+ORD-10604,2024-11-02,Wireless Mouse,Technology,Midwest,1,50.46,22.64,CUST-1197
+ORD-10572,2024-11-03,Cross-Cut Paper Shredder,Office Supplies,East,1,84.71,21.97,CUST-1122
+ORD-10804,2024-11-03,Premium Hoodie,Apparel,South,2,127.77,51.6,CUST-1232
+ORD-10991,2024-11-04,Premium Binder,Office Supplies,South,2,28.3,13.49,CUST-1099
+ORD-11143,2024-11-04,Premium Hoodie,Apparel,West,8,541.12,213.2,CUST-1135
+ORD-10277,2024-11-05,LED Desk Lamp,Furniture,West,1,49.05,17.89,CUST-1168
+ORD-10399,2024-11-06,Gel Pens Pack,Office Supplies,West,10,131.95,86.1,CUST-1134
+ORD-10186,2024-11-07,Sticky Notes (6-Pack),Office Supplies,Midwest,2,16.42,10.19,CUST-1246
+ORD-10781,2024-11-07,Filing Cabinet,Furniture,East,2,212.52,56.78,CUST-1090
+ORD-10049,2024-11-09,Laptop Pro,Technology,West,2,2612.12,616.2,CUST-1009
+ORD-10368,2024-11-10,Sports Socks (3-Pack),Apparel,West,1,15.78,8.99,CUST-1119
+ORD-10726,2024-11-10,Mesh Office Chair,Furniture,East,3,667.25,-25.27,CUST-1062
+ORD-10162,2024-11-13,Dual Monitor Stand,Technology,West,1,130.46,41.69,CUST-1007
+ORD-10166,2024-11-14,Wireless Mouse,Technology,East,1,50.72,-4.5,CUST-1004
+ORD-10395,2024-11-15,Filing Cabinet,Furniture,Midwest,1,112.84,26.63,CUST-1024
+ORD-10467,2024-11-15,Designer Sunglasses,Apparel,West,2,319.14,153.48,CUST-1115
+ORD-10022,2024-11-16,Filing Cabinet,Furniture,South,1,105.8,27.03,CUST-1081
+ORD-10325,2024-11-16,Filing Cabinet,Furniture,Midwest,3,325.49,84.38,CUST-1190
+ORD-10507,2024-11-16,Noise-Cancelling Headphones,Technology,East,1,251.55,87.21,CUST-1043
+ORD-10789,2024-11-16,Leather Wallet,Apparel,East,2,81.16,38.5,CUST-1233
+ORD-10914,2024-11-18,Premium Binder,Office Supplies,West,2,32.57,15.76,CUST-1220
+ORD-10213,2024-11-19,Filing Cabinet,Furniture,West,3,345.65,-32.45,CUST-1232
+ORD-10283,2024-11-22,Ergonomic Desk,Furniture,South,5,1680.5,149.74,CUST-1017
+ORD-10777,2024-11-22,SmartPhone X,Technology,West,2,1675.98,389.71,CUST-1016
+ORD-10821,2024-11-22,Ergonomic Desk,Furniture,South,1,346.4,63.43,CUST-1188
+ORD-10210,2024-11-23,4-Tier Bookshelf,Furniture,East,2,360.58,56.89,CUST-1168
+ORD-10336,2024-11-23,Designer Sunglasses,Apparel,West,1,154.89,70.63,CUST-1143
+ORD-10352,2024-11-24,Laptop Pro,Technology,West,1,1200.03,-40.72,CUST-1127
+ORD-10920,2024-11-24,Premium Hoodie,Apparel,Midwest,1,67.16,27.5,CUST-1051
+ORD-10639,2024-11-27,Athletic Sneakers,Apparel,West,2,242.03,47.64,CUST-1082
+ORD-11023,2024-11-28,Ergonomic Desk,Furniture,West,2,759.2,124.87,CUST-1212
+ORD-11092,2024-11-29,Filing Cabinet,Furniture,South,1,106.78,-14.17,CUST-1201
+ORD-10854,2024-11-30,Heavy Duty Stapler,Office Supplies,East,2,50.08,14.23,CUST-1240
+ORD-10141,2024-12-01,Laptop Pro,Technology,West,2,2435.44,559.22,CUST-1107
+ORD-10450,2024-12-01,Athletic Sneakers,Apparel,West,1,114.62,27.62,CUST-1150
+ORD-10184,2024-12-02,Ergonomic Desk,Furniture,Midwest,2,727.54,134.13,CUST-1006
+ORD-10564,2024-12-02,Cross-Cut Paper Shredder,Office Supplies,West,1,88.71,10.99,CUST-1039
+ORD-10093,2024-12-03,Premium Hoodie,Apparel,West,1,66.18,25.96,CUST-1092
+ORD-10772,2024-12-03,LED Desk Lamp,Furniture,East,2,87.53,36.49,CUST-1187
+ORD-10851,2024-12-03,Cross-Cut Paper Shredder,Office Supplies,West,1,85.82,24.73,CUST-1185
+ORD-10869,2024-12-04,Noise-Cancelling Headphones,Technology,West,1,264.73,-5.89,CUST-1066
+ORD-10899,2024-12-04,Sticky Notes (6-Pack),Office Supplies,East,2,15.99,9.73,CUST-1044
+ORD-10344,2024-12-06,Ergonomic Desk,Furniture,Midwest,1,361.73,66.52,CUST-1065
+ORD-10442,2024-12-06,Noise-Cancelling Headphones,Technology,West,1,264.1,96.99,CUST-1232
+ORD-10769,2024-12-06,Heavy Duty Stapler,Office Supplies,East,2,51.07,23.17,CUST-1196
+ORD-11148,2024-12-07,Gel Pens Pack,Office Supplies,South,1,11.37,7.28,CUST-1180
+ORD-10404,2024-12-09,Heavy Duty Stapler,Office Supplies,East,1,26.15,11.21,CUST-1134
+ORD-10416,2024-12-09,4-Tier Bookshelf,Furniture,Midwest,1,175.47,27.84,CUST-1160
+ORD-10014,2024-12-10,Dual Monitor Stand,Technology,East,1,124.56,21.84,CUST-1115
+ORD-10027,2024-12-10,Noise-Cancelling Headphones,Technology,West,1,253.02,88.66,CUST-1228
+ORD-10073,2024-12-10,Athletic Sneakers,Apparel,West,1,119.51,43.53,CUST-1084
+ORD-10354,2024-12-10,Laptop Pro,Technology,West,4,5205.78,1179.27,CUST-1006
+ORD-10904,2024-12-11,Athletic Sneakers,Apparel,Midwest,5,530.85,194.23,CUST-1158
+ORD-10936,2024-12-11,Heavy Duty Stapler,Office Supplies,East,1,25.99,12.62,CUST-1044
+ORD-10713,2024-12-12,Heavy Duty Stapler,Office Supplies,West,2,53.29,25.57,CUST-1056
+ORD-10085,2024-12-13,Noise-Cancelling Headphones,Technology,East,1,238.69,90.22,CUST-1109
+ORD-10178,2024-12-14,Sticky Notes (6-Pack),Office Supplies,South,4,29.62,17.46,CUST-1127
+ORD-10947,2024-12-15,Noise-Cancelling Headphones,Technology,East,1,255.9,98.29,CUST-1087
+ORD-10149,2024-12-17,Premium Binder,Office Supplies,East,1,15.28,7.04,CUST-1044
+ORD-10524,2024-12-18,Wireless Mouse,Technology,East,1,50.89,23.13,CUST-1141
+ORD-10198,2024-12-19,Heavy Duty Stapler,Office Supplies,East,1,26.17,12.4,CUST-1148
+ORD-10941,2024-12-19,Premium Binder,Office Supplies,Midwest,1,15.14,8.18,CUST-1105
+ORD-10913,2024-12-20,Dual Monitor Stand,Technology,East,3,350.66,101.11,CUST-1093
+ORD-10638,2024-12-21,SmartPhone X,Technology,West,1,866.27,208.03,CUST-1011
+ORD-10483,2024-12-24,Noise-Cancelling Headphones,Technology,East,2,518.13,199.25,CUST-1237
+ORD-10720,2024-12-24,Gel Pens Pack,Office Supplies,West,1,11.98,7.35,CUST-1029
+ORD-11029,2024-12-25,Laptop Pro,Technology,West,1,1198.43,264.97,CUST-1057
+ORD-10082,2024-12-26,Athletic Sneakers,Apparel,West,5,591.35,133.27,CUST-1200
+ORD-10142,2024-12-26,Cross-Cut Paper Shredder,Office Supplies,Midwest,4,336.09,102.25,CUST-1033
+ORD-10505,2024-12-26,Ergonomic Desk,Furniture,West,1,353.32,61.09,CUST-1162
+ORD-10489,2024-12-28,Wireless Mouse,Technology,South,1,49.74,20.72,CUST-1156
+ORD-10820,2024-12-28,Sports Socks (3-Pack),Apparel,Midwest,2,29.21,18.76,CUST-1232
+ORD-10675,2024-12-29,4-Tier Bookshelf,Furniture,West,1,197.72,18.45,CUST-1189
+ORD-10245,2024-12-31,Gel Pens Pack,Office Supplies,Midwest,1,11.44,3.28,CUST-1153
+ORD-10971,2024-12-31,Premium Hoodie,Apparel,West,1,69.44,19.15,CUST-1132
+ORD-10786,2025-01-01,Laptop Pro,Technology,Midwest,4,4947.39,1178.37,CUST-1199
+ORD-10711,2025-01-02,Laptop Pro,Technology,West,1,1228.01,186.88,CUST-1170
+ORD-10889,2025-01-02,Laptop Pro,Technology,East,3,3561.55,733.89,CUST-1004
+ORD-10391,2025-01-04,Gel Pens Pack,Office Supplies,East,1,11.86,6.88,CUST-1137
+ORD-10848,2025-01-04,Sticky Notes (6-Pack),Office Supplies,West,1,8.81,2.71,CUST-1028
+ORD-11157,2025-01-04,4-Tier Bookshelf,Furniture,West,1,197.31,27.17,CUST-1171
+ORD-10599,2025-01-06,4-Tier Bookshelf,Furniture,East,1,175.69,24.65,CUST-1084
+ORD-10636,2025-01-09,Mesh Office Chair,Furniture,West,2,462.5,92.3,CUST-1104
+ORD-11052,2025-01-09,Leather Wallet,Apparel,West,1,41.98,22.48,CUST-1028
+ORD-10129,2025-01-11,Heavy Duty Stapler,Office Supplies,South,3,69.84,29.36,CUST-1008
+ORD-10251,2025-01-11,Dual Monitor Stand,Technology,East,4,500.56,159.33,CUST-1049
+ORD-10290,2025-01-11,Dual Monitor Stand,Technology,Midwest,1,114.29,33.51,CUST-1240
+ORD-10968,2025-01-11,SmartPhone X,Technology,East,2,1609.43,-226.39,CUST-1179
+ORD-10236,2025-01-12,Dual Monitor Stand,Technology,East,2,230.55,45.47,CUST-1017
+ORD-10262,2025-01-12,SmartPhone X,Technology,Midwest,3,2348.04,541.23,CUST-1188
+ORD-11034,2025-01-15,Premium Hoodie,Apparel,East,2,123.97,46.59,CUST-1235
+ORD-11114,2025-01-15,Heavy Duty Stapler,Office Supplies,Midwest,1,24.37,-3.07,CUST-1067
+ORD-10743,2025-01-16,LED Desk Lamp,Furniture,West,2,90.31,-0.29,CUST-1156
+ORD-10202,2025-01-17,Filing Cabinet,Furniture,South,2,213.95,49.55,CUST-1136
+ORD-10664,2025-01-17,Athletic Sneakers,Apparel,South,5,507.24,164.24,CUST-1087
+ORD-11005,2025-01-17,Wireless Mouse,Technology,South,1,48.21,22.96,CUST-1054
+ORD-10254,2025-01-18,Wireless Mouse,Technology,West,1,52.6,25.13,CUST-1030
+ORD-10286,2025-01-19,Filing Cabinet,Furniture,Midwest,8,850.19,207.65,CUST-1223
+ORD-10901,2025-01-19,Heavy Duty Stapler,Office Supplies,Midwest,1,24.6,10.08,CUST-1180
+ORD-11091,2025-01-19,Ergonomic Desk,Furniture,South,2,661.04,118.85,CUST-1230
+ORD-10078,2025-01-20,Filing Cabinet,Furniture,Midwest,1,107.44,28.67,CUST-1044
+ORD-10153,2025-01-20,LED Desk Lamp,Furniture,Midwest,2,87.15,38.08,CUST-1245
+ORD-10219,2025-01-20,Noise-Cancelling Headphones,Technology,East,1,255.63,95.45,CUST-1087
+ORD-10222,2025-01-20,Dual Monitor Stand,Technology,Midwest,1,125.42,20.47,CUST-1030
+ORD-10982,2025-01-20,Sports Socks (3-Pack),Apparel,Midwest,3,44.24,20.31,CUST-1181
+ORD-10613,2025-01-21,Laptop Pro,Technology,East,2,2288.95,365.36,CUST-1170
+ORD-10697,2025-01-21,Mesh Office Chair,Furniture,Midwest,4,864.78,185.37,CUST-1136
+ORD-10849,2025-01-21,Premium Hoodie,Apparel,Midwest,1,64.7,25.06,CUST-1181
+ORD-10032,2025-01-22,Dual Monitor Stand,Technology,West,1,124.92,39.88,CUST-1074
+ORD-10094,2025-01-22,Ergonomic Desk,Furniture,South,4,1273.74,212.97,CUST-1204
+ORD-10506,2025-01-22,Sticky Notes (6-Pack),Office Supplies,South,1,7.68,5.4,CUST-1213
+ORD-11138,2025-01-23,Athletic Sneakers,Apparel,Midwest,3,322.74,103.51,CUST-1142
+ORD-11140,2025-01-24,Dual Monitor Stand,Technology,East,3,347.12,110.35,CUST-1144
+ORD-10373,2025-01-25,Mesh Office Chair,Furniture,East,1,223.52,40.91,CUST-1028
+ORD-10159,2025-01-26,Heavy Duty Stapler,Office Supplies,West,1,26.86,11.97,CUST-1229
+ORD-10385,2025-01-26,Athletic Sneakers,Apparel,East,2,219.05,-4.19,CUST-1025
+ORD-10275,2025-01-29,Cross-Cut Paper Shredder,Office Supplies,Midwest,3,261.25,31.73,CUST-1103
+ORD-10534,2025-01-30,Cross-Cut Paper Shredder,Office Supplies,Midwest,1,81.43,24.87,CUST-1055
+ORD-11050,2025-01-31,Athletic Sneakers,Apparel,East,2,223.65,70.73,CUST-1200
+ORD-10684,2025-02-01,4-Tier Bookshelf,Furniture,East,2,376.32,60.15,CUST-1191
+ORD-10925,2025-02-03,LED Desk Lamp,Furniture,West,4,180.81,-9.79,CUST-1238
+ORD-10953,2025-02-03,Premium Hoodie,Apparel,South,5,304.03,49.67,CUST-1067
+ORD-10779,2025-02-04,Wireless Mouse,Technology,Midwest,1,51.73,24.24,CUST-1061
+ORD-10783,2025-02-04,Leather Wallet,Apparel,South,1,39.0,21.35,CUST-1141
+ORD-10274,2025-02-06,Laptop Pro,Technology,East,2,2351.38,504.29,CUST-1012
+ORD-10008,2025-02-08,Leather Wallet,Apparel,Midwest,3,121.61,54.76,CUST-1051
+ORD-10317,2025-02-08,LED Desk Lamp,Furniture,East,3,134.17,54.62,CUST-1050
+ORD-10521,2025-02-08,Wireless Mouse,Technology,Midwest,1,49.44,21.83,CUST-1206
+ORD-10531,2025-02-08,Laptop Pro,Technology,East,3,3619.43,782.02,CUST-1044
+ORD-10998,2025-02-08,Sports Socks (3-Pack),Apparel,West,2,30.96,18.15,CUST-1246
+ORD-10571,2025-02-09,SmartPhone X,Technology,West,2,1694.77,430.88,CUST-1001
+ORD-10466,2025-02-10,Sports Socks (3-Pack),Apparel,West,1,15.19,4.79,CUST-1155
+ORD-10728,2025-02-10,4-Tier Bookshelf,Furniture,West,1,182.54,29.18,CUST-1232
+ORD-11096,2025-02-10,Filing Cabinet,Furniture,East,5,564.87,143.35,CUST-1227
+ORD-10161,2025-02-11,Mesh Office Chair,Furniture,Midwest,2,427.0,78.49,CUST-1082
+ORD-10646,2025-02-11,Cross-Cut Paper Shredder,Office Supplies,East,1,87.84,22.18,CUST-1168
+ORD-10689,2025-02-11,Noise-Cancelling Headphones,Technology,East,1,247.08,94.64,CUST-1245
+ORD-10733,2025-02-11,Filing Cabinet,Furniture,East,5,534.81,138.62,CUST-1054
+ORD-10356,2025-02-12,Dual Monitor Stand,Technology,West,2,252.92,-28.45,CUST-1059
+ORD-10239,2025-02-13,Laptop Pro,Technology,Midwest,1,1237.63,34.99,CUST-1146
+ORD-10488,2025-02-14,Filing Cabinet,Furniture,West,1,115.58,28.77,CUST-1015
+ORD-10937,2025-02-15,Gel Pens Pack,Office Supplies,Midwest,2,23.28,15.06,CUST-1155
+ORD-10033,2025-02-16,Sticky Notes (6-Pack),Office Supplies,East,2,16.25,9.93,CUST-1036
+ORD-10471,2025-02-16,Designer Sunglasses,Apparel,Midwest,5,768.32,-70.82,CUST-1058
+ORD-10122,2025-02-17,Laptop Pro,Technology,South,1,1184.12,237.31,CUST-1125
+ORD-10195,2025-02-17,Heavy Duty Stapler,Office Supplies,South,1,23.6,11.62,CUST-1152
+ORD-10334,2025-02-17,Sports Socks (3-Pack),Apparel,West,3,47.22,27.87,CUST-1024
+ORD-10338,2025-02-19,SmartPhone X,Technology,Midwest,1,815.91,205.64,CUST-1129
+ORD-10150,2025-02-20,Wireless Mouse,Technology,Midwest,1,50.91,23.03,CUST-1082
+ORD-10305,2025-02-20,SmartPhone X,Technology,South,3,2384.88,612.88,CUST-1031
+ORD-10452,2025-02-20,Heavy Duty Stapler,Office Supplies,East,1,25.73,10.8,CUST-1147
+ORD-10752,2025-02-20,Sports Socks (3-Pack),Apparel,South,5,70.34,38.86,CUST-1075
+ORD-10906,2025-02-21,Gel Pens Pack,Office Supplies,East,1,11.82,6.78,CUST-1230
+ORD-10857,2025-02-22,Sticky Notes (6-Pack),Office Supplies,Midwest,1,7.68,4.69,CUST-1155
+ORD-11099,2025-02-22,Designer Sunglasses,Apparel,East,2,299.13,137.48,CUST-1214
+ORD-10167,2025-02-23,Designer Sunglasses,Apparel,West,1,151.41,64.39,CUST-1030
+ORD-10741,2025-02-25,Wireless Mouse,Technology,South,1,49.07,22.62,CUST-1246
+ORD-10287,2025-02-26,SmartPhone X,Technology,West,1,809.45,217.06,CUST-1246
+ORD-10934,2025-02-26,Gel Pens Pack,Office Supplies,West,4,49.86,32.1,CUST-1194
+ORD-10291,2025-02-27,Mesh Office Chair,Furniture,East,2,429.28,92.16,CUST-1118
+ORD-10453,2025-02-27,Mesh Office Chair,Furniture,West,1,222.01,40.9,CUST-1081
+ORD-11056,2025-02-27,Ergonomic Desk,Furniture,West,1,350.52,66.49,CUST-1147
+ORD-10102,2025-02-28,SmartPhone X,Technology,East,3,2284.04,598.41,CUST-1016
+ORD-10257,2025-02-28,Gel Pens Pack,Office Supplies,West,5,64.78,42.22,CUST-1062
+ORD-10253,2025-03-01,Designer Sunglasses,Apparel,South,5,724.09,312.76,CUST-1147
+ORD-10487,2025-03-01,Wireless Mouse,Technology,East,4,196.71,93.3,CUST-1241
+ORD-10670,2025-03-02,Premium Binder,Office Supplies,West,1,15.39,8.32,CUST-1188
+ORD-10596,2025-03-03,Wireless Mouse,Technology,West,1,51.2,23.15,CUST-1043
+ORD-10229,2025-03-04,Mesh Office Chair,Furniture,Midwest,2,428.11,-59.22,CUST-1055
+ORD-10036,2025-03-11,Premium Binder,Office Supplies,East,3,44.08,22.59,CUST-1248
+ORD-10175,2025-03-11,Gel Pens Pack,Office Supplies,Midwest,2,23.37,9.29,CUST-1233
+ORD-10655,2025-03-11,Gel Pens Pack,Office Supplies,Midwest,1,11.73,6.89,CUST-1239
+ORD-11035,2025-03-12,4-Tier Bookshelf,Furniture,East,1,187.47,30.36,CUST-1103
+ORD-10091,2025-03-13,Heavy Duty Stapler,Office Supplies,Midwest,1,25.34,11.74,CUST-1025
+ORD-10780,2025-03-13,LED Desk Lamp,Furniture,West,1,45.88,16.86,CUST-1048
+ORD-10784,2025-03-13,Premium Binder,Office Supplies,East,1,15.74,7.33,CUST-1229
+ORD-11004,2025-03-14,Gel Pens Pack,Office Supplies,South,1,10.96,6.4,CUST-1099
+ORD-11136,2025-03-14,Gel Pens Pack,Office Supplies,East,2,23.06,13.58,CUST-1115
+ORD-11094,2025-03-15,Dual Monitor Stand,Technology,East,1,116.87,26.22,CUST-1120
+ORD-10956,2025-03-16,Ergonomic Desk,Furniture,South,1,348.0,57.77,CUST-1233
+ORD-10371,2025-03-18,Laptop Pro,Technology,West,1,1208.27,253.81,CUST-1000
+ORD-10256,2025-03-19,Ergonomic Desk,Furniture,South,4,1359.78,226.49,CUST-1107
+ORD-10359,2025-03-19,Athletic Sneakers,Apparel,West,3,348.9,119.31,CUST-1240
+ORD-10699,2025-03-19,Mesh Office Chair,Furniture,East,1,216.04,44.26,CUST-1246
+ORD-10046,2025-03-21,Premium Binder,Office Supplies,Midwest,2,28.72,7.7,CUST-1165
+ORD-10525,2025-03-24,Designer Sunglasses,Apparel,South,2,286.17,136.42,CUST-1109
+ORD-10546,2025-03-25,Laptop Pro,Technology,Midwest,1,1211.9,291.42,CUST-1132
+ORD-10232,2025-03-26,Wireless Mouse,Technology,West,10,506.57,-25.06,CUST-1162
+ORD-10443,2025-03-26,Heavy Duty Stapler,Office Supplies,West,5,131.06,62.97,CUST-1131
+ORD-10716,2025-03-26,Dual Monitor Stand,Technology,East,1,123.07,34.23,CUST-1222
+ORD-11009,2025-03-26,Designer Sunglasses,Apparel,Midwest,3,452.02,86.87,CUST-1164
+ORD-11017,2025-03-26,Ergonomic Desk,Furniture,East,3,1098.32,196.43,CUST-1012
+ORD-11103,2025-03-26,Cross-Cut Paper Shredder,Office Supplies,West,3,261.02,73.65,CUST-1121
+ORD-10007,2025-03-27,Leather Wallet,Apparel,West,1,42.58,14.27,CUST-1183
+ORD-10012,2025-03-28,4-Tier Bookshelf,Furniture,West,2,390.87,64.42,CUST-1198
+ORD-10292,2025-03-28,4-Tier Bookshelf,Furniture,South,3,531.59,72.96,CUST-1206
+ORD-11124,2025-03-29,Laptop Pro,Technology,Midwest,2,2357.61,247.93,CUST-1229
+ORD-10249,2025-04-01,Premium Binder,Office Supplies,East,1,15.16,7.49,CUST-1084
+ORD-10939,2025-04-02,LED Desk Lamp,Furniture,West,2,96.65,27.27,CUST-1246
+ORD-11168,2025-04-02,SmartPhone X,Technology,Midwest,3,2296.13,533.98,CUST-1167
+ORD-10704,2025-04-03,Ergonomic Desk,Furniture,Midwest,2,734.05,126.56,CUST-1141
+ORD-10867,2025-04-03,Leather Wallet,Apparel,Midwest,1,41.22,20.97,CUST-1121
+ORD-10888,2025-04-06,Premium Hoodie,Apparel,South,3,177.52,74.1,CUST-1081
+ORD-10379,2025-04-08,Sticky Notes (6-Pack),Office Supplies,East,3,24.63,16.19,CUST-1168
+ORD-11075,2025-04-09,Filing Cabinet,Furniture,West,1,117.4,28.41,CUST-1037
+ORD-10476,2025-04-10,Cross-Cut Paper Shredder,Office Supplies,West,1,84.8,22.05,CUST-1225
+ORD-10298,2025-04-11,Laptop Pro,Technology,East,1,1188.45,279.95,CUST-1145
+ORD-10301,2025-04-12,4-Tier Bookshelf,Furniture,South,1,166.89,-18.77,CUST-1106
+ORD-10705,2025-04-12,Heavy Duty Stapler,Office Supplies,West,3,77.69,33.66,CUST-1037
+ORD-11191,2025-04-12,Mesh Office Chair,Furniture,East,1,220.35,42.28,CUST-1067
+ORD-10649,2025-04-13,Wireless Mouse,Technology,South,2,94.7,45.7,CUST-1109
+ORD-10692,2025-04-13,Ergonomic Desk,Furniture,South,1,320.8,31.65,CUST-1232
+ORD-10424,2025-04-15,Sticky Notes (6-Pack),Office Supplies,Midwest,4,33.33,20.1,CUST-1097
+ORD-10706,2025-04-15,Sticky Notes (6-Pack),Office Supplies,Midwest,1,7.86,2.55,CUST-1217
+ORD-10750,2025-04-15,Laptop Pro,Technology,Midwest,1,1248.78,271.58,CUST-1178
+ORD-10415,2025-04-16,Wireless Mouse,Technology,West,1,50.36,21.48,CUST-1155
+ORD-10578,2025-04-18,Designer Sunglasses,Apparel,West,3,456.71,188.99,CUST-1054
+ORD-11130,2025-04-18,Mesh Office Chair,Furniture,Midwest,4,921.35,90.3,CUST-1202
+ORD-10602,2025-04-19,Wireless Mouse,Technology,West,3,161.69,74.82,CUST-1138
+ORD-11079,2025-04-19,Leather Wallet,Apparel,East,1,39.55,21.32,CUST-1025
+ORD-11131,2025-04-19,LED Desk Lamp,Furniture,West,1,45.62,19.1,CUST-1015
+ORD-10408,2025-04-21,Noise-Cancelling Headphones,Technology,South,2,459.0,152.25,CUST-1188
+ORD-10938,2025-04-21,Athletic Sneakers,Apparel,West,2,237.8,42.33,CUST-1176
+ORD-10600,2025-04-23,SmartPhone X,Technology,East,1,785.07,191.55,CUST-1147
+ORD-10787,2025-04-23,4-Tier Bookshelf,Furniture,West,3,585.08,65.97,CUST-1232
+ORD-10930,2025-04-23,Cross-Cut Paper Shredder,Office Supplies,East,1,81.15,10.32,CUST-1145
+ORD-10246,2025-04-24,Heavy Duty Stapler,Office Supplies,West,10,262.17,121.01,CUST-1203
+ORD-10762,2025-04-24,Designer Sunglasses,Apparel,East,2,303.82,-2.38,CUST-1172
+ORD-10926,2025-04-24,Filing Cabinet,Furniture,Midwest,1,106.78,18.19,CUST-1107
+ORD-10272,2025-04-26,Heavy Duty Stapler,Office Supplies,Midwest,1,24.24,11.07,CUST-1123
+ORD-11093,2025-04-26,Cross-Cut Paper Shredder,Office Supplies,West,1,86.43,23.03,CUST-1115
+ORD-10179,2025-04-27,Premium Hoodie,Apparel,East,3,202.23,75.42,CUST-1055
+ORD-10833,2025-04-27,Designer Sunglasses,Apparel,South,2,299.08,138.45,CUST-1088
+ORD-11111,2025-04-27,Laptop Pro,Technology,East,1,1190.09,-139.1,CUST-1124
+ORD-10593,2025-04-28,LED Desk Lamp,Furniture,West,2,90.51,34.43,CUST-1149
+ORD-10182,2025-04-29,Premium Binder,Office Supplies,West,1,16.13,7.42,CUST-1137
+ORD-10654,2025-04-29,Filing Cabinet,Furniture,East,1,107.69,15.64,CUST-1156
+ORD-10137,2025-05-01,Noise-Cancelling Headphones,Technology,South,4,966.66,311.32,CUST-1137
+ORD-10903,2025-05-01,4-Tier Bookshelf,Furniture,West,3,552.14,74.6,CUST-1117
+ORD-10922,2025-05-02,Gel Pens Pack,Office Supplies,East,1,12.3,-1.09,CUST-1222
+ORD-10151,2025-05-06,Dual Monitor Stand,Technology,South,1,108.97,25.69,CUST-1051
+ORD-10422,2025-05-06,Premium Binder,Office Supplies,East,3,46.54,25.02,CUST-1100
+ORD-10754,2025-05-06,Laptop Pro,Technology,West,3,3781.0,770.93,CUST-1061
+ORD-10822,2025-05-07,Laptop Pro,Technology,South,1,1111.01,230.71,CUST-1207
+ORD-10590,2025-05-08,Laptop Pro,Technology,West,1,1246.45,263.62,CUST-1206
+ORD-10633,2025-05-08,Sports Socks (3-Pack),Apparel,East,3,43.51,25.51,CUST-1012
+ORD-10915,2025-05-08,Leather Wallet,Apparel,South,1,37.58,19.98,CUST-1054
+ORD-10144,2025-05-11,Wireless Mouse,Technology,South,1,45.93,8.41,CUST-1218
+ORD-10963,2025-05-12,LED Desk Lamp,Furniture,East,3,133.14,35.33,CUST-1126
+ORD-10128,2025-05-13,Laptop Pro,Technology,Midwest,3,3753.79,901.11,CUST-1159
+ORD-10215,2025-05-13,Laptop Pro,Technology,East,1,1234.86,247.12,CUST-1169
+ORD-10959,2025-05-13,Premium Binder,Office Supplies,East,1,15.16,7.37,CUST-1059
+ORD-10203,2025-05-14,Leather Wallet,Apparel,South,2,77.79,35.23,CUST-1202
+ORD-10381,2025-05-14,Noise-Cancelling Headphones,Technology,West,4,1022.8,218.77,CUST-1125
+ORD-10634,2025-05-14,Designer Sunglasses,Apparel,West,8,1318.01,554.39,CUST-1058
+ORD-10856,2025-05-14,Sports Socks (3-Pack),Apparel,Midwest,2,30.21,17.04,CUST-1066
+ORD-10686,2025-05-15,Noise-Cancelling Headphones,Technology,Midwest,2,518.67,180.77,CUST-1182
+ORD-11105,2025-05-15,Designer Sunglasses,Apparel,East,3,444.58,209.74,CUST-1164
+ORD-11187,2025-05-15,Cross-Cut Paper Shredder,Office Supplies,Midwest,4,344.97,88.63,CUST-1245
+ORD-10271,2025-05-17,Premium Binder,Office Supplies,West,1,15.0,6.81,CUST-1158
+ORD-10412,2025-05-17,Filing Cabinet,Furniture,East,8,914.4,210.91,CUST-1062
+ORD-10177,2025-05-18,Laptop Pro,Technology,South,4,4539.11,939.37,CUST-1016
+ORD-10319,2025-05-23,Athletic Sneakers,Apparel,Midwest,2,215.11,70.96,CUST-1001
+ORD-10220,2025-05-24,LED Desk Lamp,Furniture,West,1,47.61,18.89,CUST-1127
+ORD-10498,2025-05-24,Laptop Pro,Technology,South,3,3274.29,-126.51,CUST-1044
+ORD-11126,2025-05-24,LED Desk Lamp,Furniture,Midwest,3,139.15,51.14,CUST-1188
+ORD-10323,2025-05-25,Dual Monitor Stand,Technology,Midwest,2,240.96,79.32,CUST-1196
+ORD-10486,2025-05-25,LED Desk Lamp,Furniture,West,1,45.38,17.14,CUST-1215
+ORD-10555,2025-05-25,Noise-Cancelling Headphones,Technology,Midwest,3,765.77,-64.59,CUST-1163
+ORD-10552,2025-05-26,Wireless Mouse,Technology,West,2,109.51,48.04,CUST-1073
+ORD-10056,2025-05-27,Athletic Sneakers,Apparel,West,2,233.4,79.76,CUST-1058
+ORD-11116,2025-05-27,Dual Monitor Stand,Technology,West,3,382.18,122.2,CUST-1018
+ORD-10342,2025-05-28,Heavy Duty Stapler,Office Supplies,West,2,54.66,18.17,CUST-1155
+ORD-10064,2025-05-29,4-Tier Bookshelf,Furniture,West,1,184.91,25.87,CUST-1165
+ORD-10340,2025-05-29,Gel Pens Pack,Office Supplies,East,2,23.49,0.13,CUST-1056
+ORD-10989,2025-05-29,Cross-Cut Paper Shredder,Office Supplies,West,2,172.39,52.2,CUST-1001
+ORD-11176,2025-05-29,Wireless Mouse,Technology,East,1,51.48,23.77,CUST-1112
+ORD-11186,2025-05-29,Premium Hoodie,Apparel,East,4,259.74,-10.98,CUST-1035
+ORD-10785,2025-05-31,Filing Cabinet,Furniture,East,2,214.94,50.82,CUST-1241
+ORD-11129,2025-06-01,Sticky Notes (6-Pack),Office Supplies,South,1,7.76,5.13,CUST-1009
+ORD-10770,2025-06-04,Filing Cabinet,Furniture,East,1,113.47,29.33,CUST-1048
+ORD-10879,2025-06-04,Dual Monitor Stand,Technology,West,2,262.14,71.46,CUST-1066
+ORD-11147,2025-06-05,Designer Sunglasses,Apparel,West,4,660.01,121.92,CUST-1001
+ORD-10328,2025-06-06,Heavy Duty Stapler,Office Supplies,East,3,74.85,30.95,CUST-1081
+ORD-10757,2025-06-07,Wireless Mouse,Technology,East,3,156.2,69.27,CUST-1246
+ORD-11025,2025-06-07,Ergonomic Desk,Furniture,East,2,669.26,115.39,CUST-1081
+ORD-10470,2025-06-08,Sports Socks (3-Pack),Apparel,West,3,48.13,11.96,CUST-1245
+ORD-10658,2025-06-09,LED Desk Lamp,Furniture,Midwest,4,182.55,67.35,CUST-1080
+ORD-10764,2025-06-09,Premium Hoodie,Apparel,South,2,127.41,49.06,CUST-1003
+ORD-11015,2025-06-09,Filing Cabinet,Furniture,Midwest,1,113.63,28.61,CUST-1202
+ORD-10837,2025-06-11,Dual Monitor Stand,Technology,South,3,350.43,103.88,CUST-1105
+ORD-11167,2025-06-11,Cross-Cut Paper Shredder,Office Supplies,East,4,353.74,97.21,CUST-1052
+ORD-10183,2025-06-12,Laptop Pro,Technology,East,1,1178.95,-132.52,CUST-1207
+ORD-10601,2025-06-12,4-Tier Bookshelf,Furniture,East,1,179.07,27.63,CUST-1222
+ORD-10868,2025-06-12,4-Tier Bookshelf,Furniture,West,2,389.36,40.01,CUST-1056
+ORD-10944,2025-06-12,Filing Cabinet,Furniture,East,5,550.08,132.62,CUST-1084
+ORD-10163,2025-06-16,Premium Binder,Office Supplies,West,5,75.44,37.93,CUST-1067
+ORD-10190,2025-06-16,Dual Monitor Stand,Technology,East,1,116.31,32.03,CUST-1105
+ORD-10532,2025-06-16,Heavy Duty Stapler,Office Supplies,West,3,75.78,35.04,CUST-1030
+ORD-10535,2025-06-19,Sticky Notes (6-Pack),Office Supplies,West,1,8.44,4.09,CUST-1059
+ORD-10632,2025-06-19,Mesh Office Chair,Furniture,West,1,240.03,47.55,CUST-1229
+ORD-10885,2025-06-19,SmartPhone X,Technology,Midwest,4,3168.48,812.93,CUST-1058
+ORD-10331,2025-06-20,Premium Hoodie,Apparel,East,2,130.19,-17.32,CUST-1185
+ORD-10224,2025-06-22,Cross-Cut Paper Shredder,Office Supplies,South,3,247.69,72.59,CUST-1140
+ORD-10732,2025-06-22,Sticky Notes (6-Pack),Office Supplies,East,1,8.19,5.18,CUST-1151
+ORD-11170,2025-06-22,SmartPhone X,Technology,South,2,1502.04,381.9,CUST-1055
+ORD-10130,2025-06-25,Laptop Pro,Technology,Midwest,2,2428.56,561.82,CUST-1245
+ORD-10327,2025-06-26,LED Desk Lamp,Furniture,East,5,218.66,-1.41,CUST-1152
+ORD-10390,2025-06-26,Mesh Office Chair,Furniture,Midwest,1,219.34,44.02,CUST-1112
+ORD-10729,2025-06-26,Cross-Cut Paper Shredder,Office Supplies,Midwest,2,165.73,42.56,CUST-1059
+ORD-11107,2025-06-26,Mesh Office Chair,Furniture,Midwest,1,227.86,43.37,CUST-1048
+ORD-10314,2025-06-27,Mesh Office Chair,Furniture,East,2,452.04,83.72,CUST-1003
+ORD-10474,2025-06-27,Dual Monitor Stand,Technology,Midwest,1,121.64,37.35,CUST-1028
+ORD-10576,2025-06-27,Premium Hoodie,Apparel,East,2,128.94,52.04,CUST-1043
+ORD-10751,2025-06-29,Dual Monitor Stand,Technology,Midwest,2,228.69,46.65,CUST-1169
+ORD-10119,2025-06-30,4-Tier Bookshelf,Furniture,East,3,513.3,78.45,CUST-1004
+ORD-10401,2025-06-30,Premium Binder,Office Supplies,South,2,27.08,12.56,CUST-1213
+ORD-10341,2025-07-01,LED Desk Lamp,Furniture,East,1,46.24,18.96,CUST-1222
+ORD-10491,2025-07-02,Filing Cabinet,Furniture,West,1,115.33,27.22,CUST-1223
+ORD-11090,2025-07-02,Laptop Pro,Technology,East,2,2285.03,516.89,CUST-1090
+ORD-10618,2025-07-03,Cross-Cut Paper Shredder,Office Supplies,West,1,89.93,27.68,CUST-1048
+ORD-10324,2025-07-04,Designer Sunglasses,Apparel,East,1,151.53,71.85,CUST-1106
+ORD-10455,2025-07-04,Designer Sunglasses,Apparel,Midwest,1,154.57,64.78,CUST-1044
+ORD-10288,2025-07-05,Premium Binder,Office Supplies,East,1,15.11,4.9,CUST-1151
+ORD-11060,2025-07-06,Gel Pens Pack,Office Supplies,Midwest,1,12.4,7.04,CUST-1084
+ORD-10363,2025-07-08,Premium Binder,Office Supplies,East,1,15.45,8.24,CUST-1206
+ORD-10698,2025-07-08,Athletic Sneakers,Apparel,East,1,108.15,-9.68,CUST-1107
+ORD-10882,2025-07-08,Premium Binder,Office Supplies,East,1,15.6,0.02,CUST-1115
+ORD-11173,2025-07-08,4-Tier Bookshelf,Furniture,West,1,197.61,-25.75,CUST-1058
+ORD-10116,2025-07-09,Athletic Sneakers,Apparel,East,3,324.68,115.69,CUST-1079
+ORD-10343,2025-07-09,Ergonomic Desk,Furniture,East,2,716.78,122.16,CUST-1054
+ORD-10731,2025-07-09,Wireless Mouse,Technology,South,1,48.38,12.57,CUST-1112
+ORD-10265,2025-07-10,Filing Cabinet,Furniture,South,1,104.61,25.41,CUST-1131
+ORD-10631,2025-07-10,Filing Cabinet,Furniture,West,5,552.49,130.98,CUST-1230
+ORD-11021,2025-07-10,Wireless Mouse,Technology,West,3,155.67,32.26,CUST-1107
+ORD-10037,2025-07-11,Sticky Notes (6-Pack),Office Supplies,East,2,16.41,10.2,CUST-1070
+ORD-11192,2025-07-11,LED Desk Lamp,Furniture,Midwest,1,46.81,17.12,CUST-1227
+ORD-10160,2025-07-12,Wireless Mouse,Technology,West,1,52.59,23.56,CUST-1098
+ORD-10176,2025-07-13,4-Tier Bookshelf,Furniture,West,1,190.05,30.3,CUST-1213
+ORD-10355,2025-07-13,Gel Pens Pack,Office Supplies,Midwest,2,23.38,14.54,CUST-1163
+ORD-10405,2025-07-13,Wireless Mouse,Technology,East,2,101.1,41.06,CUST-1225
+ORD-10013,2025-07-15,Mesh Office Chair,Furniture,West,1,219.6,-9.87,CUST-1245
+ORD-10227,2025-07-16,Dual Monitor Stand,Technology,East,10,1246.19,343.64,CUST-1090
+ORD-10273,2025-07-17,Wireless Mouse,Technology,South,2,90.48,41.38,CUST-1098
+ORD-10045,2025-07-19,Gel Pens Pack,Office Supplies,South,1,11.43,6.27,CUST-1246
+ORD-10886,2025-07-19,Noise-Cancelling Headphones,Technology,Midwest,1,245.64,77.52,CUST-1069
+ORD-10965,2025-07-19,Noise-Cancelling Headphones,Technology,South,1,234.0,87.04,CUST-1013
+ORD-10217,2025-07-21,Designer Sunglasses,Apparel,Midwest,3,470.21,225.99,CUST-1106
+ORD-10614,2025-07-21,Filing Cabinet,Furniture,Midwest,2,209.82,48.91,CUST-1113
+ORD-11047,2025-07-23,Heavy Duty Stapler,Office Supplies,South,2,46.88,23.03,CUST-1097
+ORD-10242,2025-07-24,Premium Binder,Office Supplies,Midwest,1,14.88,7.82,CUST-1145
+ORD-10278,2025-07-24,Ergonomic Desk,Furniture,East,1,366.12,49.27,CUST-1007
+ORD-10687,2025-07-24,Premium Binder,Office Supplies,South,1,14.23,7.11,CUST-1114
+ORD-10252,2025-07-25,Athletic Sneakers,Apparel,East,1,112.01,26.01,CUST-1190
+ORD-10216,2025-07-27,Laptop Pro,Technology,Midwest,1,1142.9,40.74,CUST-1149
+ORD-10267,2025-07-28,Laptop Pro,Technology,West,3,3613.45,821.68,CUST-1058
+ORD-10431,2025-07-28,Ergonomic Desk,Furniture,Midwest,2,676.93,127.97,CUST-1059
+ORD-10529,2025-07-28,Sports Socks (3-Pack),Apparel,East,1,15.01,8.6,CUST-1234
+ORD-10637,2025-07-29,SmartPhone X,Technology,East,3,2364.17,643.44,CUST-1241
+ORD-10735,2025-07-30,Dual Monitor Stand,Technology,Midwest,1,125.19,34.18,CUST-1060
+ORD-10766,2025-07-30,Filing Cabinet,Furniture,South,2,214.89,-31.23,CUST-1150
+ORD-11164,2025-07-30,Dual Monitor Stand,Technology,East,1,121.02,34.98,CUST-1226
+ORD-10536,2025-07-31,Mesh Office Chair,Furniture,West,2,484.22,48.12,CUST-1012
+ORD-10573,2025-08-01,SmartPhone X,Technology,East,10,8306.36,2269.42,CUST-1189
+ORD-10674,2025-08-01,Sports Socks (3-Pack),Apparel,West,2,30.76,-0.09,CUST-1062
+ORD-10950,2025-08-01,Gel Pens Pack,Office Supplies,South,1,11.7,6.82,CUST-1113
+ORD-10188,2025-08-02,LED Desk Lamp,Furniture,Midwest,1,45.46,17.61,CUST-1129
+ORD-10212,2025-08-04,Designer Sunglasses,Apparel,West,1,154.85,72.63,CUST-1057
+ORD-10320,2025-08-04,Wireless Mouse,Technology,West,2,100.83,41.63,CUST-1003
+ORD-10671,2025-08-04,Mesh Office Chair,Furniture,East,1,226.32,43.96,CUST-1036
+ORD-10995,2025-08-04,Leather Wallet,Apparel,East,1,41.99,19.82,CUST-1130
+ORD-10204,2025-08-05,Mesh Office Chair,Furniture,East,2,452.4,94.77,CUST-1168
+ORD-10974,2025-08-05,Filing Cabinet,Furniture,West,1,116.14,31.32,CUST-1215
+ORD-11046,2025-08-05,Premium Hoodie,Apparel,West,1,69.0,25.36,CUST-1191
+ORD-11069,2025-08-05,Designer Sunglasses,Apparel,East,2,285.73,120.38,CUST-1128
+ORD-11066,2025-08-06,4-Tier Bookshelf,Furniture,West,1,185.12,5.34,CUST-1119
+ORD-10615,2025-08-07,Heavy Duty Stapler,Office Supplies,South,1,23.66,11.58,CUST-1112
+ORD-10677,2025-08-07,Gel Pens Pack,Office Supplies,West,1,12.47,7.83,CUST-1137
+ORD-10824,2025-08-07,Filing Cabinet,Furniture,West,1,118.37,30.03,CUST-1113
+ORD-10932,2025-08-07,Noise-Cancelling Headphones,Technology,West,2,527.19,176.76,CUST-1169
+ORD-10942,2025-08-07,LED Desk Lamp,Furniture,West,1,48.67,17.68,CUST-1176
+ORD-11115,2025-08-07,Heavy Duty Stapler,Office Supplies,West,1,25.67,7.32,CUST-1211
+ORD-11195,2025-08-07,Filing Cabinet,Furniture,East,3,329.73,89.08,CUST-1201
+ORD-10966,2025-08-08,Ergonomic Desk,Furniture,East,1,353.08,36.88,CUST-1006
+ORD-10651,2025-08-09,SmartPhone X,Technology,West,5,4384.25,1143.1,CUST-1145
+ORD-10001,2025-08-10,Leather Wallet,Apparel,East,2,81.15,43.89,CUST-1240
+ORD-10121,2025-08-10,Filing Cabinet,Furniture,East,4,456.66,74.87,CUST-1132
+ORD-10562,2025-08-10,LED Desk Lamp,Furniture,East,2,93.16,40.57,CUST-1170
+ORD-10831,2025-08-10,Designer Sunglasses,Apparel,West,1,161.47,74.19,CUST-1066
+ORD-10020,2025-08-11,Leather Wallet,Apparel,West,2,82.6,42.39,CUST-1214
+ORD-10043,2025-08-12,Designer Sunglasses,Apparel,West,2,305.31,130.86,CUST-1145
+ORD-10100,2025-08-12,Mesh Office Chair,Furniture,East,1,227.6,43.31,CUST-1129
+ORD-11142,2025-08-13,4-Tier Bookshelf,Furniture,South,1,168.85,27.56,CUST-1245
+ORD-10626,2025-08-14,Filing Cabinet,Furniture,West,1,113.6,31.09,CUST-1040
+ORD-10132,2025-08-16,Wireless Mouse,Technology,East,4,197.98,89.05,CUST-1225
+ORD-10306,2025-08-17,Filing Cabinet,Furniture,West,2,233.59,60.54,CUST-1041
+ORD-10499,2025-08-17,Ergonomic Desk,Furniture,East,3,1015.14,-139.05,CUST-1182
+ORD-10107,2025-08-19,Sports Socks (3-Pack),Apparel,West,1,15.33,9.68,CUST-1114
+ORD-10758,2025-08-19,Mesh Office Chair,Furniture,Midwest,4,889.44,168.49,CUST-1183
+ORD-10802,2025-08-19,Wireless Mouse,Technology,East,1,49.98,16.52,CUST-1246
+ORD-10509,2025-08-20,Sports Socks (3-Pack),Apparel,West,1,15.82,6.61,CUST-1129
+ORD-10566,2025-08-21,Dual Monitor Stand,Technology,West,8,985.6,287.62,CUST-1216
+ORD-10873,2025-08-21,Gel Pens Pack,Office Supplies,West,2,24.1,13.38,CUST-1185
+ORD-10688,2025-08-22,LED Desk Lamp,Furniture,South,2,85.33,32.02,CUST-1030
+ORD-10891,2025-08-23,Gel Pens Pack,Office Supplies,West,1,13.11,8.15,CUST-1191
+ORD-10348,2025-08-26,Gel Pens Pack,Office Supplies,South,2,23.02,15.17,CUST-1070
+ORD-10978,2025-08-26,4-Tier Bookshelf,Furniture,Midwest,2,359.76,54.93,CUST-1091
+ORD-11146,2025-08-26,Designer Sunglasses,Apparel,West,4,598.77,139.05,CUST-1098
+ORD-10714,2025-08-28,LED Desk Lamp,Furniture,West,8,365.25,139.59,CUST-1167
+ORD-11188,2025-08-28,Premium Binder,Office Supplies,West,5,76.83,34.78,CUST-1170
+ORD-10793,2025-08-30,Premium Binder,Office Supplies,East,4,60.82,23.59,CUST-1176
+ORD-11113,2025-08-30,Filing Cabinet,Furniture,Midwest,3,314.32,78.01,CUST-1246
+ORD-11044,2025-08-31,Designer Sunglasses,Apparel,East,4,581.68,252.31,CUST-1155
+ORD-10081,2025-09-01,Gel Pens Pack,Office Supplies,Midwest,2,23.7,15.23,CUST-1109
+ORD-10846,2025-09-01,Designer Sunglasses,Apparel,East,2,305.05,150.16,CUST-1070
+ORD-10024,2025-09-03,Noise-Cancelling Headphones,Technology,West,2,514.75,114.66,CUST-1060
+ORD-10629,2025-09-04,Heavy Duty Stapler,Office Supplies,West,1,26.49,8.53,CUST-1134
+ORD-10900,2025-09-05,SmartPhone X,Technology,West,2,1621.15,393.22,CUST-1134
+ORD-10436,2025-09-06,Heavy Duty Stapler,Office Supplies,South,1,23.06,10.31,CUST-1098
+ORD-11031,2025-09-07,Gel Pens Pack,Office Supplies,Midwest,1,11.98,6.83,CUST-1070
+ORD-10588,2025-09-08,Sticky Notes (6-Pack),Office Supplies,West,2,17.08,4.62,CUST-1137
+ORD-10761,2025-09-08,Filing Cabinet,Furniture,West,2,237.91,56.23,CUST-1069
+ORD-10905,2025-09-08,Heavy Duty Stapler,Office Supplies,Midwest,2,50.6,21.89,CUST-1163
+ORD-10553,2025-09-09,Wireless Mouse,Technology,Midwest,2,99.96,48.21,CUST-1130
+ORD-11144,2025-09-09,Wireless Mouse,Technology,South,1,49.43,22.83,CUST-1159
+ORD-10111,2025-09-10,Wireless Mouse,Technology,East,4,208.51,93.83,CUST-1212
+ORD-10138,2025-09-10,Athletic Sneakers,Apparel,East,1,107.49,39.61,CUST-1043
+ORD-10294,2025-09-10,LED Desk Lamp,Furniture,South,2,88.37,36.84,CUST-1205
+ORD-10504,2025-09-12,Gel Pens Pack,Office Supplies,Midwest,5,62.93,37.52,CUST-1067
+ORD-10594,2025-09-12,4-Tier Bookshelf,Furniture,South,1,166.18,23.67,CUST-1087
+ORD-10767,2025-09-12,Filing Cabinet,Furniture,West,3,349.21,87.56,CUST-1175
+ORD-10055,2025-09-16,Laptop Pro,Technology,South,2,2320.83,522.48,CUST-1169
+ORD-10838,2025-09-18,4-Tier Bookshelf,Furniture,East,2,358.09,58.74,CUST-1001
+ORD-10147,2025-09-19,Sticky Notes (6-Pack),Office Supplies,East,1,7.88,5.13,CUST-1006
+ORD-10218,2025-09-20,Sports Socks (3-Pack),Apparel,Midwest,1,14.77,8.49,CUST-1236
+ORD-11007,2025-09-23,Sports Socks (3-Pack),Apparel,Midwest,1,15.28,9.79,CUST-1147
+ORD-10834,2025-09-25,Cross-Cut Paper Shredder,Office Supplies,West,2,173.93,48.05,CUST-1025
+ORD-10497,2025-09-27,Gel Pens Pack,Office Supplies,South,10,112.24,66.54,CUST-1130
+ORD-10712,2025-09-27,Sticky Notes (6-Pack),Office Supplies,East,1,8.36,5.16,CUST-1016
+ORD-10480,2025-09-28,Heavy Duty Stapler,Office Supplies,West,3,77.79,32.4,CUST-1064
+ORD-10441,2025-09-29,Gel Pens Pack,Office Supplies,West,1,12.54,4.94,CUST-1139
+ORD-10523,2025-10-01,4-Tier Bookshelf,Furniture,East,5,931.92,105.11,CUST-1136
+ORD-10612,2025-10-01,Premium Hoodie,Apparel,South,1,60.95,11.28,CUST-1006
+ORD-10682,2025-10-01,Heavy Duty Stapler,Office Supplies,West,1,26.93,-0.69,CUST-1015
+ORD-10433,2025-10-02,Dual Monitor Stand,Technology,South,1,110.35,30.27,CUST-1037
+ORD-10402,2025-10-05,Heavy Duty Stapler,Office Supplies,West,1,26.15,11.01,CUST-1031
+ORD-10595,2025-10-05,Athletic Sneakers,Apparel,Midwest,1,107.15,41.08,CUST-1034
+ORD-10683,2025-10-05,LED Desk Lamp,Furniture,East,1,45.65,19.96,CUST-1051
+ORD-10240,2025-10-07,Athletic Sneakers,Apparel,South,3,305.14,-39.03,CUST-1077
+ORD-10569,2025-10-07,Gel Pens Pack,Office Supplies,East,1,11.42,7.03,CUST-1248
+ORD-10337,2025-10-08,Mesh Office Chair,Furniture,South,2,406.76,42.64,CUST-1144
+ORD-11083,2025-10-08,Heavy Duty Stapler,Office Supplies,West,1,26.03,0.36,CUST-1054
+ORD-10592,2025-10-09,Mesh Office Chair,Furniture,West,1,241.9,49.65,CUST-1117
+ORD-10747,2025-10-09,Premium Hoodie,Apparel,South,2,126.12,47.5,CUST-1177
+ORD-10519,2025-10-15,SmartPhone X,Technology,West,1,863.59,237.24,CUST-1205
+ORD-10321,2025-10-16,Sports Socks (3-Pack),Apparel,West,1,15.54,4.99,CUST-1077
+ORD-10585,2025-10-16,Filing Cabinet,Furniture,South,4,426.34,113.29,CUST-1100
+ORD-10722,2025-10-16,Leather Wallet,Apparel,South,2,72.64,-6.57,CUST-1182
+ORD-10861,2025-10-16,Designer Sunglasses,Apparel,East,1,145.54,5.44,CUST-1048
+ORD-10515,2025-10-22,Premium Hoodie,Apparel,West,1,69.54,27.1,CUST-1182
+ORD-10518,2025-10-22,Gel Pens Pack,Office Supplies,East,2,23.6,14.25,CUST-1205
+ORD-10538,2025-10-22,Sticky Notes (6-Pack),Office Supplies,East,1,7.81,2.82,CUST-1036
+ORD-10439,2025-10-23,Mesh Office Chair,Furniture,Midwest,1,210.21,37.86,CUST-1077
+ORD-10347,2025-10-24,Wireless Mouse,Technology,East,3,148.76,63.43,CUST-1226
+ORD-10701,2025-10-24,Laptop Pro,Technology,Midwest,5,6038.9,1365.8,CUST-1143
+ORD-10803,2025-10-24,Filing Cabinet,Furniture,South,2,211.09,28.66,CUST-1114
+ORD-11112,2025-10-24,Sports Socks (3-Pack),Apparel,West,3,48.4,31.59,CUST-1087
+ORD-11199,2025-10-24,Athletic Sneakers,Apparel,Midwest,1,115.28,25.4,CUST-1141
+ORD-10099,2025-10-25,Mesh Office Chair,Furniture,East,1,217.62,46.65,CUST-1003
+ORD-10479,2025-10-25,Sports Socks (3-Pack),Apparel,West,2,32.51,20.45,CUST-1149
+ORD-10517,2025-10-26,Premium Binder,Office Supplies,East,10,151.51,81.5,CUST-1035
+ORD-10970,2025-10-26,Mesh Office Chair,Furniture,East,3,685.81,143.37,CUST-1185
+ORD-10330,2025-10-28,Mesh Office Chair,Furniture,East,5,1125.43,229.98,CUST-1226
+ORD-10967,2025-10-28,4-Tier Bookshelf,Furniture,East,1,186.37,-12.61,CUST-1243
+ORD-10840,2025-10-29,Cross-Cut Paper Shredder,Office Supplies,West,1,90.4,24.85,CUST-1240
+ORD-11165,2025-10-30,Filing Cabinet,Furniture,South,4,420.75,96.01,CUST-1208
+ORD-10739,2025-10-31,Sticky Notes (6-Pack),Office Supplies,West,3,26.12,18.2,CUST-1231
+ORD-10235,2025-11-01,Leather Wallet,Apparel,Midwest,1,41.91,21.32,CUST-1191
+ORD-11183,2025-11-03,Noise-Cancelling Headphones,Technology,West,3,826.44,298.25,CUST-1240
+ORD-10048,2025-11-04,Filing Cabinet,Furniture,East,1,107.39,27.63,CUST-1205
+ORD-10361,2025-11-04,Leather Wallet,Apparel,West,1,43.5,13.55,CUST-1070
+ORD-10460,2025-11-04,Wireless Mouse,Technology,East,2,98.68,47.68,CUST-1117
+ORD-10883,2025-11-04,Leather Wallet,Apparel,East,2,78.08,38.08,CUST-1081
+ORD-10118,2025-11-06,4-Tier Bookshelf,Furniture,West,4,730.66,103.41,CUST-1037
+ORD-11104,2025-11-06,Filing Cabinet,Furniture,West,2,223.52,33.62,CUST-1056
+ORD-10795,2025-11-07,LED Desk Lamp,Furniture,West,2,95.34,34.89,CUST-1012
+ORD-10510,2025-11-09,Noise-Cancelling Headphones,Technology,East,2,514.43,191.58,CUST-1043
+ORD-10318,2025-11-12,Premium Binder,Office Supplies,East,2,30.62,13.87,CUST-1220
+ORD-10533,2025-11-12,Designer Sunglasses,Apparel,West,1,155.36,75.64,CUST-1152
+ORD-10058,2025-11-13,Premium Binder,Office Supplies,West,1,15.43,-1.72,CUST-1091
+ORD-10451,2025-11-14,Laptop Pro,Technology,Midwest,1,1155.29,-54.06,CUST-1206
+ORD-10284,2025-11-15,Athletic Sneakers,Apparel,Midwest,1,111.62,42.64,CUST-1206
+ORD-10917,2025-11-15,Leather Wallet,Apparel,West,2,80.49,36.88,CUST-1034
+ORD-10398,2025-11-16,Noise-Cancelling Headphones,Technology,East,1,247.96,87.07,CUST-1218
+ORD-10392,2025-11-19,Sports Socks (3-Pack),Apparel,South,2,27.51,-2.0,CUST-1237
+ORD-10134,2025-11-20,Gel Pens Pack,Office Supplies,West,1,13.03,7.24,CUST-1246
+ORD-10616,2025-11-20,Gel Pens Pack,Office Supplies,West,3,38.7,23.94,CUST-1047
+ORD-10303,2025-11-21,Gel Pens Pack,Office Supplies,West,2,24.77,13.73,CUST-1055
+ORD-11149,2025-11-22,Designer Sunglasses,Apparel,East,3,443.53,211.12,CUST-1000
+ORD-10376,2025-11-23,Ergonomic Desk,Furniture,South,1,323.69,53.55,CUST-1145
+ORD-10790,2025-11-23,Designer Sunglasses,Apparel,South,1,148.8,50.55,CUST-1206
+ORD-10264,2025-11-24,Cross-Cut Paper Shredder,Office Supplies,South,2,160.32,44.49,CUST-1169
+ORD-10364,2025-11-24,Filing Cabinet,Furniture,Midwest,2,227.67,57.34,CUST-1012
+ORD-10023,2025-11-25,Wireless Mouse,Technology,West,3,162.15,43.58,CUST-1044
+ORD-10650,2025-11-26,Designer Sunglasses,Apparel,East,2,293.46,75.95,CUST-1154
+ORD-10259,2025-11-28,4-Tier Bookshelf,Furniture,Midwest,2,353.5,54.15,CUST-1051
+ORD-10482,2025-11-28,Heavy Duty Stapler,Office Supplies,West,10,260.72,124.36,CUST-1182
+ORD-10640,2025-11-30,Cross-Cut Paper Shredder,Office Supplies,East,1,87.6,26.73,CUST-1147
+ORD-10680,2025-11-30,Dual Monitor Stand,Technology,Midwest,2,239.67,72.37,CUST-1215
+ORD-10481,2025-12-01,Leather Wallet,Apparel,East,3,116.85,4.23,CUST-1004
+ORD-10961,2025-12-01,Athletic Sneakers,Apparel,West,1,119.27,42.75,CUST-1122
+ORD-11010,2025-12-04,Sticky Notes (6-Pack),Office Supplies,East,1,7.63,4.69,CUST-1224
+ORD-10413,2025-12-05,Mesh Office Chair,Furniture,East,1,227.66,42.23,CUST-1007
+ORD-10948,2025-12-05,Filing Cabinet,Furniture,West,1,115.17,26.39,CUST-1196
+ORD-10621,2025-12-06,Premium Binder,Office Supplies,East,5,78.75,37.11,CUST-1104
+ORD-11081,2025-12-06,Filing Cabinet,Furniture,East,3,336.11,50.84,CUST-1004
+ORD-11109,2025-12-08,Laptop Pro,Technology,Midwest,1,1160.7,182.62,CUST-1085
+ORD-11196,2025-12-09,Premium Binder,Office Supplies,Midwest,1,15.11,3.58,CUST-1115
+ORD-11064,2025-12-10,Premium Hoodie,Apparel,East,1,67.98,28.9,CUST-1168
+ORD-11162,2025-12-10,Athletic Sneakers,Apparel,East,1,106.4,27.19,CUST-1077
+ORD-10105,2025-12-12,Ergonomic Desk,Furniture,South,3,954.42,103.7,CUST-1129
+ORD-10890,2025-12-12,LED Desk Lamp,Furniture,East,1,46.36,17.14,CUST-1127
+ORD-10393,2025-12-13,LED Desk Lamp,Furniture,West,2,94.74,15.48,CUST-1062
+ORD-10109,2025-12-14,Dual Monitor Stand,Technology,West,2,255.43,71.1,CUST-1124
+ORD-10426,2025-12-14,Wireless Mouse,Technology,Midwest,2,102.9,47.12,CUST-1029
+ORD-10830,2025-12-14,4-Tier Bookshelf,Furniture,West,3,573.49,78.29,CUST-1137
+ORD-10962,2025-12-14,Premium Hoodie,Apparel,West,1,65.48,27.54,CUST-1136
+ORD-11102,2025-12-14,Heavy Duty Stapler,Office Supplies,East,2,51.75,24.14,CUST-1222
+ORD-10316,2025-12-15,Dual Monitor Stand,Technology,West,3,389.35,-16.19,CUST-1070
+ORD-11080,2025-12-15,Gel Pens Pack,Office Supplies,East,2,23.15,6.71,CUST-1140
+ORD-10740,2025-12-16,Dual Monitor Stand,Technology,West,1,130.8,40.89,CUST-1025
+ORD-10993,2025-12-16,Wireless Mouse,Technology,Midwest,2,100.68,49.35,CUST-1240
+ORD-10526,2025-12-17,Filing Cabinet,Furniture,Midwest,2,221.49,50.14,CUST-1190
+ORD-10071,2025-12-19,Wireless Mouse,Technology,West,1,53.52,13.58,CUST-1183
+ORD-10911,2025-12-19,Ergonomic Desk,Furniture,Midwest,1,367.02,-34.54,CUST-1048
+ORD-10003,2025-12-22,Heavy Duty Stapler,Office Supplies,Midwest,1,26.2,12.33,CUST-1074
+ORD-10092,2025-12-22,SmartPhone X,Technology,East,2,1674.07,179.57,CUST-1009
+ORD-10238,2025-12-23,Sticky Notes (6-Pack),Office Supplies,West,2,17.54,12.06,CUST-1120
+ORD-10295,2025-12-23,4-Tier Bookshelf,Furniture,West,1,184.99,28.65,CUST-1122
+ORD-10502,2025-12-23,Filing Cabinet,Furniture,South,1,100.37,23.47,CUST-1208
+ORD-10289,2025-12-24,Heavy Duty Stapler,Office Supplies,South,1,24.34,8.23,CUST-1065
+ORD-10715,2025-12-24,Laptop Pro,Technology,West,3,3769.82,874.41,CUST-1150
+ORD-11018,2025-12-26,Premium Hoodie,Apparel,East,1,64.43,19.92,CUST-1222
+ORD-10009,2025-12-27,Wireless Mouse,Technology,West,1,51.77,22.15,CUST-1176
+ORD-10484,2025-12-28,Sports Socks (3-Pack),Apparel,West,1,15.29,9.77,CUST-1213
+ORD-10760,2025-12-29,Gel Pens Pack,Office Supplies,South,1,11.0,6.0,CUST-1231
+ORD-10280,2025-12-31,Laptop Pro,Technology,West,8,9706.63,1982.26,CUST-1128
+ORD-10627,2025-12-31,Filing Cabinet,Furniture,Midwest,3,334.92,84.91,CUST-1220
+ORD-10598,2026-01-01,Premium Hoodie,Apparel,West,1,68.49,27.33,CUST-1100
+ORD-10165,2026-01-02,Noise-Cancelling Headphones,Technology,West,2,534.84,204.43,CUST-1222
+ORD-11119,2026-01-02,Athletic Sneakers,Apparel,West,2,223.14,79.8,CUST-1201
+ORD-10469,2026-01-03,Leather Wallet,Apparel,South,3,113.92,59.82,CUST-1110
+ORD-10456,2026-01-04,Gel Pens Pack,Office Supplies,Midwest,2,24.42,15.88,CUST-1113
+ORD-11053,2026-01-04,Sports Socks (3-Pack),Apparel,West,1,15.81,9.29,CUST-1128
+ORD-11150,2026-01-07,Noise-Cancelling Headphones,Technology,West,1,273.02,99.76,CUST-1169
+ORD-10223,2026-01-08,Noise-Cancelling Headphones,Technology,East,1,252.17,-12.47,CUST-1101
+ORD-10386,2026-01-08,Mesh Office Chair,Furniture,East,1,218.98,40.05,CUST-1003
+ORD-10430,2026-01-10,Mesh Office Chair,Furniture,East,2,452.89,94.62,CUST-1148
+ORD-10652,2026-01-10,Noise-Cancelling Headphones,Technology,East,1,252.09,82.09,CUST-1206
+ORD-10200,2026-01-11,Ergonomic Desk,Furniture,West,4,1428.65,251.74,CUST-1232
+ORD-10556,2026-01-11,Athletic Sneakers,Apparel,South,3,321.94,46.83,CUST-1232
+ORD-10825,2026-01-11,Designer Sunglasses,Apparel,West,3,449.82,201.91,CUST-1118
+ORD-10858,2026-01-11,Premium Binder,Office Supplies,Midwest,1,14.29,-1.62,CUST-1096
+ORD-10543,2026-01-12,Premium Hoodie,Apparel,West,1,68.77,11.31,CUST-1103
+ORD-10557,2026-01-12,SmartPhone X,Technology,Midwest,1,794.73,214.74,CUST-1127
+ORD-11122,2026-01-12,Heavy Duty Stapler,Office Supplies,Midwest,1,26.18,11.91,CUST-1035
+ORD-10258,2026-01-13,Noise-Cancelling Headphones,Technology,East,1,242.6,83.99,CUST-1185
+ORD-11006,2026-01-13,Cross-Cut Paper Shredder,Office Supplies,Midwest,1,86.66,24.54,CUST-1101
+ORD-10304,2026-01-14,Sticky Notes (6-Pack),Office Supplies,Midwest,2,16.14,11.5,CUST-1145
+ORD-10719,2026-01-14,Laptop Pro,Technology,East,2,2352.73,477.37,CUST-1244
+ORD-11185,2026-01-14,SmartPhone X,Technology,Midwest,2,1647.89,441.4,CUST-1012
+ORD-10827,2026-01-15,Mesh Office Chair,Furniture,Midwest,1,219.52,30.28,CUST-1090
+ORD-10464,2026-01-16,Gel Pens Pack,Office Supplies,West,1,12.21,6.95,CUST-1107
+ORD-10988,2026-01-18,Laptop Pro,Technology,West,1,1211.84,268.95,CUST-1114
+ORD-11037,2026-01-18,Noise-Cancelling Headphones,Technology,South,2,454.46,156.05,CUST-1033
+ORD-10296,2026-01-19,Premium Hoodie,Apparel,Midwest,1,64.21,14.34,CUST-1062
+ORD-10333,2026-01-19,Noise-Cancelling Headphones,Technology,West,1,269.04,86.36,CUST-1030
+ORD-11072,2026-01-19,Premium Hoodie,Apparel,West,1,67.2,26.9,CUST-1143
+ORD-10089,2026-01-20,Cross-Cut Paper Shredder,Office Supplies,East,1,82.62,24.15,CUST-1087
+ORD-10192,2026-01-20,Leather Wallet,Apparel,Midwest,1,41.74,19.44,CUST-1164
+ORD-10410,2026-01-20,LED Desk Lamp,Furniture,Midwest,2,87.82,37.92,CUST-1112
+ORD-10756,2026-01-20,Premium Hoodie,Apparel,East,1,65.58,14.06,CUST-1104
+ORD-10004,2026-01-21,Gel Pens Pack,Office Supplies,East,3,37.52,21.94,CUST-1192
+ORD-10419,2026-01-21,Dual Monitor Stand,Technology,East,1,118.34,32.1,CUST-1020
+ORD-10582,2026-01-21,Leather Wallet,Apparel,East,2,77.29,42.04,CUST-1029
+ORD-10693,2026-01-23,Leather Wallet,Apparel,West,2,85.57,45.88,CUST-1220
+ORD-10800,2026-01-23,Sports Socks (3-Pack),Apparel,West,1,15.41,9.09,CUST-1075
+ORD-10025,2026-01-24,Gel Pens Pack,Office Supplies,Midwest,1,11.96,7.62,CUST-1065
+ORD-10574,2026-01-24,LED Desk Lamp,Furniture,West,5,241.79,98.56,CUST-1215
+ORD-10829,2026-01-24,Leather Wallet,Apparel,East,2,82.15,37.09,CUST-1012
+ORD-11169,2026-01-24,Premium Hoodie,Apparel,East,8,536.14,134.45,CUST-1095
+ORD-11012,2026-01-26,Ergonomic Desk,Furniture,East,2,732.22,128.52,CUST-1071
+ORD-10066,2026-01-28,Designer Sunglasses,Apparel,East,5,746.36,341.17,CUST-1194
+ORD-10734,2026-01-29,Heavy Duty Stapler,Office Supplies,West,1,25.93,10.59,CUST-1031
+ORD-10016,2026-02-02,Designer Sunglasses,Apparel,West,1,161.86,74.99,CUST-1143
+ORD-10516,2026-02-02,4-Tier Bookshelf,Furniture,West,5,930.47,133.58,CUST-1226
+ORD-10881,2026-02-03,Sticky Notes (6-Pack),Office Supplies,West,1,8.24,3.21,CUST-1090
+ORD-10668,2026-02-05,Athletic Sneakers,Apparel,East,1,106.42,35.47,CUST-1234
+ORD-10983,2026-02-05,Filing Cabinet,Furniture,West,8,894.33,208.54,CUST-1179
+ORD-10148,2026-02-06,Noise-Cancelling Headphones,Technology,West,5,1369.5,437.22,CUST-1014
+ORD-10370,2026-02-06,Gel Pens Pack,Office Supplies,South,1,11.64,6.84,CUST-1183
+ORD-11030,2026-02-06,SmartPhone X,Technology,East,1,811.11,190.19,CUST-1147
+ORD-10852,2026-02-08,Heavy Duty Stapler,Office Supplies,East,1,23.87,11.08,CUST-1056
+ORD-10969,2026-02-08,Premium Binder,Office Supplies,Midwest,1,14.47,6.94,CUST-1213
+ORD-10201,2026-02-09,Sticky Notes (6-Pack),Office Supplies,East,3,25.12,15.62,CUST-1184
+ORD-10647,2026-02-12,Designer Sunglasses,Apparel,West,4,637.88,292.69,CUST-1197
+ORD-11097,2026-02-12,Cross-Cut Paper Shredder,Office Supplies,East,8,685.18,185.67,CUST-1210
+ORD-11133,2026-02-12,Wireless Mouse,Technology,Midwest,2,102.33,1.3,CUST-1035
+ORD-10547,2026-02-13,SmartPhone X,Technology,East,2,1524.95,292.11,CUST-1001
+ORD-10052,2026-02-15,4-Tier Bookshelf,Furniture,East,2,342.42,51.99,CUST-1075
+ORD-10312,2026-02-15,Sticky Notes (6-Pack),Office Supplies,West,4,34.43,21.18,CUST-1100
+ORD-11182,2026-02-15,Cross-Cut Paper Shredder,Office Supplies,West,1,87.9,24.24,CUST-1187
+ORD-10776,2026-02-16,4-Tier Bookshelf,Furniture,Midwest,2,375.47,55.33,CUST-1130
+ORD-10268,2026-02-18,Gel Pens Pack,Office Supplies,West,1,12.96,4.45,CUST-1036
+ORD-10907,2026-02-18,Laptop Pro,Technology,Midwest,1,1216.93,289.4,CUST-1216
+ORD-10798,2026-02-20,Heavy Duty Stapler,Office Supplies,West,2,53.88,10.48,CUST-1112
+ORD-10028,2026-02-21,LED Desk Lamp,Furniture,West,1,45.07,16.88,CUST-1239
+ORD-10146,2026-02-23,Sports Socks (3-Pack),Apparel,West,1,15.78,9.58,CUST-1112
+ORD-10520,2026-02-25,LED Desk Lamp,Furniture,Midwest,2,90.04,-2.91,CUST-1152
+ORD-10708,2026-02-26,Designer Sunglasses,Apparel,South,1,138.57,44.45,CUST-1185
+ORD-10808,2026-02-27,Cross-Cut Paper Shredder,Office Supplies,West,4,342.19,63.45,CUST-1199
+ORD-10910,2026-02-27,Laptop Pro,Technology,Midwest,4,4646.75,957.2,CUST-1039
+ORD-10029,2026-02-28,Noise-Cancelling Headphones,Technology,West,1,275.57,105.06,CUST-1140
+ORD-10136,2026-02-28,Heavy Duty Stapler,Office Supplies,South,3,69.77,28.6,CUST-1046
+ORD-10164,2026-02-28,4-Tier Bookshelf,Furniture,Midwest,1,181.85,28.83,CUST-1070
+ORD-10813,2026-02-28,Dual Monitor Stand,Technology,East,5,594.73,172.43,CUST-1151
+ORD-10660,2026-03-01,Premium Hoodie,Apparel,East,1,65.97,28.39,CUST-1175
+ORD-10039,2026-03-03,Wireless Mouse,Technology,East,1,48.92,20.53,CUST-1107
+ORD-10378,2026-03-05,Wireless Mouse,Technology,East,3,143.9,65.15,CUST-1154
+ORD-11045,2026-03-05,Gel Pens Pack,Office Supplies,West,3,36.03,-5.22,CUST-1206
+ORD-10880,2026-03-06,Dual Monitor Stand,Technology,East,1,116.76,36.58,CUST-1064
+ORD-10454,2026-03-07,Wireless Mouse,Technology,West,4,213.8,90.28,CUST-1015
+ORD-11087,2026-03-07,Designer Sunglasses,Apparel,Midwest,2,297.48,63.1,CUST-1179
+ORD-10038,2026-03-08,Noise-Cancelling Headphones,Technology,West,1,250.42,89.34,CUST-1185
+ORD-10307,2026-03-08,Noise-Cancelling Headphones,Technology,West,2,513.03,180.67,CUST-1030
+ORD-10493,2026-03-08,Leather Wallet,Apparel,Midwest,1,41.82,21.16,CUST-1151
+ORD-10174,2026-03-09,Mesh Office Chair,Furniture,South,1,201.01,22.83,CUST-1137
+ORD-10630,2026-03-09,Sports Socks (3-Pack),Apparel,South,2,28.12,18.05,CUST-1227
+ORD-10438,2026-03-10,Cross-Cut Paper Shredder,Office Supplies,East,4,324.94,98.51,CUST-1141
+ORD-10079,2026-03-11,Heavy Duty Stapler,Office Supplies,East,2,48.21,21.72,CUST-1172
+ORD-10500,2026-03-12,Gel Pens Pack,Office Supplies,East,1,12.41,8.01,CUST-1169
+ORD-10826,2026-03-12,Cross-Cut Paper Shredder,Office Supplies,South,1,83.81,-0.18,CUST-1151
+ORD-11086,2026-03-12,Premium Hoodie,Apparel,Midwest,2,129.95,39.28,CUST-1060
+ORD-10542,2026-03-13,Wireless Mouse,Technology,East,2,98.64,42.17,CUST-1117
+ORD-10255,2026-03-14,Ergonomic Desk,Furniture,West,1,363.73,38.2,CUST-1061
+ORD-11198,2026-03-14,Sticky Notes (6-Pack),Office Supplies,Midwest,3,23.71,15.12,CUST-1139
+ORD-10096,2026-03-15,Ergonomic Desk,Furniture,East,1,355.9,68.97,CUST-1039
+ORD-10977,2026-03-15,SmartPhone X,Technology,West,2,1663.11,399.51,CUST-1238
+ORD-11067,2026-03-15,Premium Hoodie,Apparel,South,4,236.83,66.86,CUST-1070
+ORD-10139,2026-03-16,Dual Monitor Stand,Technology,West,1,126.0,36.48,CUST-1231
+ORD-10980,2026-03-16,LED Desk Lamp,Furniture,West,2,91.17,37.5,CUST-1246
+ORD-10377,2026-03-17,Premium Hoodie,Apparel,East,8,537.44,226.55,CUST-1176
+ORD-10403,2026-03-17,Dual Monitor Stand,Technology,South,8,888.02,-101.13,CUST-1187
+ORD-10528,2026-03-18,Cross-Cut Paper Shredder,Office Supplies,East,2,176.91,-22.43,CUST-1050
+ORD-10742,2026-03-18,Ergonomic Desk,Furniture,Midwest,2,731.49,140.91,CUST-1190
+ORD-10778,2026-03-19,Heavy Duty Stapler,Office Supplies,Midwest,1,23.84,9.83,CUST-1105
+ORD-11125,2026-03-20,Filing Cabinet,Furniture,Midwest,2,225.32,61.23,CUST-1051
+ORD-10191,2026-03-21,Laptop Pro,Technology,West,2,2473.97,537.84,CUST-1080
+ORD-10678,2026-03-21,Premium Binder,Office Supplies,West,1,15.38,3.13,CUST-1209
+ORD-10799,2026-03-21,Ergonomic Desk,Furniture,West,2,733.32,136.51,CUST-1093
+ORD-10069,2026-03-22,SmartPhone X,Technology,West,2,1649.73,451.27,CUST-1044
+ORD-10366,2026-03-23,Sticky Notes (6-Pack),Office Supplies,East,1,7.97,5.12,CUST-1176
+ORD-10958,2026-03-23,Leather Wallet,Apparel,East,2,82.87,38.7,CUST-1091
+ORD-10010,2026-03-24,Sticky Notes (6-Pack),Office Supplies,East,3,23.99,14.45,CUST-1215
+ORD-10817,2026-03-24,Designer Sunglasses,Apparel,West,2,299.32,140.31,CUST-1226
+ORD-10872,2026-03-24,Sticky Notes (6-Pack),Office Supplies,East,2,15.45,10.67,CUST-1199
+ORD-10892,2026-03-24,Leather Wallet,Apparel,Midwest,4,160.81,74.31,CUST-1148
+ORD-10076,2026-03-25,Laptop Pro,Technology,South,3,3342.42,748.39,CUST-1225
+ORD-10661,2026-03-25,Leather Wallet,Apparel,East,2,79.34,41.66,CUST-1013
+ORD-11179,2026-03-26,Premium Hoodie,Apparel,East,2,128.56,50.56,CUST-1082
+ORD-10681,2026-03-27,Sports Socks (3-Pack),Apparel,East,3,43.27,23.46,CUST-1040
+ORD-10550,2026-03-28,Premium Hoodie,Apparel,Midwest,1,65.72,25.84,CUST-1188
+ORD-10710,2026-03-28,Gel Pens Pack,Office Supplies,Midwest,8,91.85,59.19,CUST-1230
+ORD-10513,2026-03-29,LED Desk Lamp,Furniture,South,1,42.76,17.57,CUST-1015
+ORD-10870,2026-03-29,SmartPhone X,Technology,West,3,2564.58,648.74,CUST-1104
+ORD-10928,2026-03-29,Ergonomic Desk,Furniture,Midwest,1,343.06,56.02,CUST-1003
+ORD-10992,2026-03-29,Wireless Mouse,Technology,West,1,54.56,25.5,CUST-1161
+ORD-10943,2026-03-30,LED Desk Lamp,Furniture,East,1,46.44,17.65,CUST-1067
+ORD-10019,2026-03-31,Dual Monitor Stand,Technology,Midwest,2,236.87,75.21,CUST-1132
+ORD-10156,2026-04-02,Mesh Office Chair,Furniture,East,2,433.0,88.09,CUST-1188
+ORD-10345,2026-04-02,Premium Hoodie,Apparel,Midwest,2,132.61,4.4,CUST-1097
+ORD-10472,2026-04-02,Sticky Notes (6-Pack),Office Supplies,West,3,24.28,17.06,CUST-1055
+ORD-10197,2026-04-03,Cross-Cut Paper Shredder,Office Supplies,Midwest,1,88.25,24.41,CUST-1226
+ORD-10244,2026-04-03,Leather Wallet,Apparel,West,2,85.34,40.32,CUST-1156
+ORD-11076,2026-04-03,Sports Socks (3-Pack),Apparel,West,1,15.28,8.29,CUST-1054
+ORD-10231,2026-04-05,Gel Pens Pack,Office Supplies,Midwest,1,11.53,7.03,CUST-1208
+ORD-10744,2026-04-07,4-Tier Bookshelf,Furniture,East,3,559.74,33.67,CUST-1112
+ORD-10931,2026-04-07,Mesh Office Chair,Furniture,South,8,1739.29,359.44,CUST-1044
+ORD-10423,2026-04-08,Laptop Pro,Technology,East,1,1231.53,260.39,CUST-1019
+ORD-10021,2026-04-09,Premium Binder,Office Supplies,East,2,28.86,6.66,CUST-1012
+ORD-10065,2026-04-09,Ergonomic Desk,Furniture,East,1,338.96,62.61,CUST-1205
+ORD-10496,2026-04-09,Athletic Sneakers,Apparel,East,1,113.3,-15.48,CUST-1020
+ORD-10591,2026-04-09,Leather Wallet,Apparel,East,2,80.07,38.18,CUST-1039
+ORD-10611,2026-04-09,LED Desk Lamp,Furniture,East,2,86.82,35.01,CUST-1168
+ORD-10115,2026-04-10,Heavy Duty Stapler,Office Supplies,East,1,25.71,12.39,CUST-1224
+ORD-10724,2026-04-10,Mesh Office Chair,Furniture,West,2,452.92,94.2,CUST-1003
+ORD-10062,2026-04-11,Sticky Notes (6-Pack),Office Supplies,East,1,7.61,3.05,CUST-1245
+ORD-10605,2026-04-11,Athletic Sneakers,Apparel,South,1,100.9,38.41,CUST-1069
+ORD-10945,2026-04-11,Designer Sunglasses,Apparel,East,3,454.92,209.16,CUST-1101
+ORD-10199,2026-04-12,Premium Binder,Office Supplies,East,1,15.21,3.98,CUST-1035
+ORD-10206,2026-04-12,Noise-Cancelling Headphones,Technology,West,2,531.19,180.73,CUST-1025
+ORD-10209,2026-04-12,Mesh Office Chair,Furniture,Midwest,2,422.15,51.89,CUST-1048
+ORD-10485,2026-04-12,Mesh Office Chair,Furniture,South,2,437.83,-14.34,CUST-1194
+ORD-10560,2026-04-12,Ergonomic Desk,Furniture,South,2,635.15,114.26,CUST-1106
+ORD-10495,2026-04-14,Premium Hoodie,Apparel,West,1,65.9,-0.77,CUST-1196
+ORD-10673,2026-04-14,Gel Pens Pack,Office Supplies,East,1,12.14,7.72,CUST-1014
+ORD-10996,2026-04-14,Mesh Office Chair,Furniture,East,1,211.99,42.01,CUST-1122
+ORD-10173,2026-04-16,Cross-Cut Paper Shredder,Office Supplies,East,3,261.99,73.33,CUST-1174
+ORD-10461,2026-04-17,Heavy Duty Stapler,Office Supplies,East,2,50.87,22.07,CUST-1059
+ORD-11062,2026-04-17,Ergonomic Desk,Furniture,West,4,1452.49,249.48,CUST-1169
+ORD-10143,2026-04-19,Noise-Cancelling Headphones,Technology,East,1,256.29,87.09,CUST-1231
+ORD-10863,2026-04-19,Premium Binder,Office Supplies,Midwest,1,14.37,6.84,CUST-1056
+ORD-11040,2026-04-19,Dual Monitor Stand,Technology,South,1,117.16,32.74,CUST-1209
+ORD-11032,2026-04-20,Wireless Mouse,Technology,West,2,109.32,49.95,CUST-1033
+ORD-10074,2026-04-21,Cross-Cut Paper Shredder,Office Supplies,East,3,256.3,65.16,CUST-1119
+ORD-10194,2026-04-21,Athletic Sneakers,Apparel,Midwest,1,104.99,22.24,CUST-1187
+ORD-10997,2026-04-24,Gel Pens Pack,Office Supplies,East,2,24.47,14.32,CUST-1000
+ORD-11016,2026-04-24,Leather Wallet,Apparel,West,2,85.83,41.42,CUST-1120
+ORD-10490,2026-04-25,Sports Socks (3-Pack),Apparel,South,1,14.42,9.48,CUST-1105
+ORD-10575,2026-04-26,SmartPhone X,Technology,Midwest,2,1533.38,368.53,CUST-1155
+ORD-10775,2026-04-26,4-Tier Bookshelf,Furniture,South,10,1749.86,270.19,CUST-1106
+ORD-10796,2026-04-26,Dual Monitor Stand,Technology,South,3,340.31,111.8,CUST-1028
+ORD-11008,2026-04-26,Heavy Duty Stapler,Office Supplies,West,2,54.33,-3.89,CUST-1049
+ORD-10835,2026-04-28,Mesh Office Chair,Furniture,East,1,222.77,25.86,CUST-1001
+ORD-11161,2026-04-28,Sports Socks (3-Pack),Apparel,West,4,62.32,38.11,CUST-1164
+ORD-10357,2026-04-30,Premium Hoodie,Apparel,West,1,70.99,30.17,CUST-1059
+ORD-10511,2026-04-30,SmartPhone X,Technology,Midwest,1,780.56,182.19,CUST-1007
+ORD-11078,2026-04-30,Designer Sunglasses,Apparel,West,4,608.96,272.08,CUST-1141
+ORD-10044,2026-05-03,LED Desk Lamp,Furniture,West,2,93.3,35.23,CUST-1121
+ORD-10313,2026-05-03,Premium Binder,Office Supplies,Midwest,2,30.6,10.97,CUST-1180
+ORD-10620,2026-05-03,Filing Cabinet,Furniture,East,1,110.22,19.32,CUST-1171
+ORD-10492,2026-05-04,Filing Cabinet,Furniture,South,1,106.31,24.08,CUST-1036
+ORD-10205,2026-05-05,Sports Socks (3-Pack),Apparel,East,2,29.07,17.36,CUST-1138
+ORD-11166,2026-05-05,SmartPhone X,Technology,West,2,1695.4,250.92,CUST-1119
+ORD-10015,2026-05-06,Premium Hoodie,Apparel,East,4,251.1,99.94,CUST-1220
+ORD-10877,2026-05-06,Mesh Office Chair,Furniture,Midwest,4,888.05,163.64,CUST-1187
+ORD-10060,2026-05-07,Mesh Office Chair,Furniture,West,1,219.72,39.92,CUST-1093
+ORD-11071,2026-05-07,Sticky Notes (6-Pack),Office Supplies,East,1,8.14,5.79,CUST-1084
+ORD-10462,2026-05-08,Sports Socks (3-Pack),Apparel,East,1,14.26,-0.92,CUST-1235
+ORD-10696,2026-05-09,Heavy Duty Stapler,Office Supplies,East,3,71.55,22.27,CUST-1101
+ORD-10909,2026-05-09,Mesh Office Chair,Furniture,West,1,230.29,50.21,CUST-1225
+ORD-10736,2026-05-10,LED Desk Lamp,Furniture,South,2,84.05,16.07,CUST-1064
+ORD-11160,2026-05-10,Dual Monitor Stand,Technology,Midwest,1,125.21,22.47,CUST-1247
+ORD-10946,2026-05-12,Sticky Notes (6-Pack),Office Supplies,South,1,7.61,5.07,CUST-1186
+ORD-10871,2026-05-13,Sports Socks (3-Pack),Apparel,West,3,47.8,30.98,CUST-1200
+ORD-10894,2026-05-13,Designer Sunglasses,Apparel,West,1,152.99,48.95,CUST-1093
+ORD-10448,2026-05-14,Laptop Pro,Technology,East,1,1166.26,47.68,CUST-1145
+ORD-10266,2026-05-16,Ergonomic Desk,Furniture,Midwest,3,1078.95,206.04,CUST-1169
+ORD-10053,2026-05-18,Designer Sunglasses,Apparel,Midwest,4,592.18,147.64,CUST-1084
+ORD-10587,2026-05-18,Sticky Notes (6-Pack),Office Supplies,West,1,8.29,5.29,CUST-1227
+ORD-10002,2026-05-21,Mesh Office Chair,Furniture,West,2,483.78,102.49,CUST-1078
+ORD-10140,2026-05-21,Dual Monitor Stand,Technology,West,4,482.88,148.28,CUST-1209
+ORD-11070,2026-05-21,Noise-Cancelling Headphones,Technology,East,5,1263.06,57.4,CUST-1201
+ORD-10067,2026-05-22,Filing Cabinet,Furniture,Midwest,8,861.95,203.47,CUST-1133
+ORD-10625,2026-05-22,LED Desk Lamp,Furniture,West,2,94.37,36.22,CUST-1143
+ORD-10875,2026-05-22,Premium Hoodie,Apparel,West,2,133.87,58.61,CUST-1246
+ORD-10679,2026-05-23,Premium Hoodie,Apparel,West,2,135.28,24.42,CUST-1172
+ORD-10158,2026-05-24,Noise-Cancelling Headphones,Technology,West,1,274.05,92.83,CUST-1222
+ORD-10514,2026-05-25,Premium Hoodie,Apparel,West,2,139.16,50.76,CUST-1108
+ORD-10884,2026-05-28,Ergonomic Desk,Furniture,West,1,375.77,70.97,CUST-1091
+ORD-10979,2026-05-28,Premium Hoodie,Apparel,East,2,125.6,54.67,CUST-1109
+ORD-10579,2026-05-29,LED Desk Lamp,Furniture,West,3,135.2,50.26,CUST-1098
+ORD-11033,2026-05-29,Sports Socks (3-Pack),Apparel,West,2,32.97,21.47,CUST-1029
+ORD-10005,2026-05-30,Cross-Cut Paper Shredder,Office Supplies,West,1,88.22,22.3,CUST-1237
+ORD-10332,2026-05-30,Sports Socks (3-Pack),Apparel,Midwest,10,147.49,70.18,CUST-1036
+ORD-10372,2026-05-30,Premium Binder,Office Supplies,West,1,16.53,8.42,CUST-1114
+ORD-11145,2026-05-30,Athletic Sneakers,Apparel,East,1,104.73,34.14,CUST-1082
+ORD-10717,2026-06-01,Designer Sunglasses,Apparel,Midwest,3,465.47,219.74,CUST-1011
